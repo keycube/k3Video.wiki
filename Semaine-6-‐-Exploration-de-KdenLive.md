@@ -5,15 +5,15 @@
 
 L'objectif de cette semaine était d'expérimenter les possibilités du logiciel de montage open source **Kdenlive** pour créer une interface virtuelle superposée à une vidéo filmée à la première personne (POV).
 
-L'idée est de simuler un écran transparent dans lequel du texte apparaît progressivement lorsque l'utilisateur appuie sur les touches du Keycube.
+L'idée est de simuler un écran transparent dans lequel du texte apparaît progressivement lorsque l'utilisateur appuie sur les touches du keycube.
 
-Cette expérimentation constitue une première étape vers le développement d'un pipeline reproductible de création de vidéos démonstratives du Keycube.
+Cette expérimentation constitue une première étape vers le développement d'un pipeline reproductible de création de vidéos démonstratives du keycube.
 
 ### Critères de réussite
 
 - Créer une interface semi-transparente superposée à une vidéo POV.
 - Simuler l'apparition progressive du texte saisi.
-- Synchroniser l'apparition des caractères avec les interactions du Keycube.
+- Synchroniser l'apparition des caractères avec les interactions du keycube.
 - Ajouter un curseur animé pour rendre l'interface plus crédible.
 - Évaluer le rendu visuel et les limites de cette méthode, notamment lors des mouvements de caméra.
 
@@ -25,7 +25,7 @@ Cette expérimentation constitue une première étape vers le développement d'u
 
 La première étape consistait à créer une interface visuelle pouvant être superposée à une séquence POV.
 
-Une première piste vidéo contient la séquence originale filmée avec le Keycube.
+Une première piste vidéo contient la séquence originale filmée avec le keycube.
 
 L'interface a ensuite été créée à l'aide d'un **Title Clip** dans Kdenlive. Elle comprend :
 
@@ -59,7 +59,7 @@ L'effet **Rectangular Alpha Mask** a ensuite été appliqué au clip afin de con
 
 La largeur du masque est animée à l'aide d'images clés (*keyframes*) pour révéler progressivement les caractères.
 
-Chaque image clé est positionnée de manière à correspondre à une pression sur une touche du Keycube dans la vidéo.
+Chaque image clé est positionnée de manière à correspondre à une pression sur une touche du keycube dans la vidéo.
 
 L'interpolation des images clés a été configurée en mode **Discrete**.
 
@@ -96,7 +96,7 @@ La structure actuelle du montage Kdenlive est la suivante :
 | V4 | Curseur animé | Déplacement et clignotement du curseur |
 | V3 | Texte avec masque | Apparition progressive des caractères |
 | V2 | Interface virtuelle | Arrière-plan semi-transparent et éléments graphiques |
-| V1 | Vidéo POV | Séquence originale du Keycube |
+| V1 | Vidéo POV | Séquence originale du keycube |
 
 <img width="620" height="183" alt="Capture d’écran 2026-10-14 165432" src="https://github.com/user-attachments/assets/00ee6624-4347-46d0-937b-25903af5cd4a" />
 
@@ -125,7 +125,7 @@ Chaque caractère nécessite un ajustement du masque ainsi qu'un repositionnemen
 
 Même pour une phrase relativement courte, cette méthode demande un nombre important d'images clés.
 
-La synchronisation avec les frappes du Keycube augmente également le temps nécessaire au montage.
+La synchronisation avec les frappes du keycube augmente également le temps nécessaire au montage.
 
 **Constat :** bien que cette méthode fonctionne, elle demeure peu efficace pour produire régulièrement des vidéos contenant de longues séquences de texte.
 
@@ -138,7 +138,7 @@ Une solution plus automatisée devra être explorée afin de faciliter la reprod
 
 L'expérimentation a permis de créer une première interface virtuelle fonctionnelle avec Kdenlive.
 
-Le résultat présente un écran bleu semi-transparent superposé à une vidéo POV, dans lequel du texte jaune apparaît progressivement lorsque l'utilisateur appuie sur les touches du Keycube.
+Le résultat présente un écran bleu semi-transparent superposé à une vidéo POV, dans lequel du texte jaune apparaît progressivement lorsque l'utilisateur appuie sur les touches du keycube.
 
 Un curseur animé accompagne le texte et se déplace à chaque nouvelle frappe.
 
