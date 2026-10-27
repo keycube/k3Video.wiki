@@ -42,7 +42,7 @@ Les objectifs spécifiques du projet sont les suivants :
 
 Le projet devra permettre de réaliser les éléments suivants :
 
-- Création d'au moins une séquence vidéo démonstrative du Keycube.
+- Création d'au moins une séquence vidéo démonstrative du keycube.
 - Intégration d'une interface de texte superposée à une séquence vidéo.
 - Animation progressive du texte pour simuler une saisie au clavier.
 - Intégration d'un curseur visuel permettant de renforcer l'effet de saisie.
@@ -62,7 +62,7 @@ Les fonctionnalités suivantes pourront être explorées si les objectifs princi
 
 ## 7. Utilisateurs visés
 
-Les résultats du projet sont principalement destinés à l'équipe du Keycube (professeur, étudiandts futurs etc.) qui pourront utiliser les vidéos produites pour présenter le dispositif et illustrer ses possibilités.
+Les résultats du projet sont principalement destinés à l'équipe du keycube (professeur, étudiandts futurs etc.) qui pourront utiliser les vidéos produites pour présenter le dispositif et illustrer ses possibilités.
 
 La documentation technique pourra également servir de référence pour reproduire ou améliorer les effets visuels développés lors du stage.
 
