@@ -4,7 +4,7 @@ Ce calendrier présente la planification des activités prévues dans le cadre d
 
 Le calendrier s'échelonne sur une période de 10 semaines. les premières semaines ont étés utilisées pour élaborer le projet.
 
-L'objectif principal est de développer et documenter un pipeline reproductible de production de vidéos POV du Keycube, en utilisant principalement des outils open source.
+L'objectif principal est de développer et documenter un pipeline reproductible de production de vidéos POV du keycube, en utilisant principalement des outils open source.
 
 Le calendrier est prévisionnel et pourra être ajusté selon les résultats des expérimentations et les difficultés techniques rencontrées.
 
@@ -24,7 +24,7 @@ Le calendrier est prévisionnel et pourra être ajusté selon les résultats des
 # Semaine 8 - Prises de vues caméra et développement de l'interface visuelle
 
 ## Objectif : 
-Expérimenter avec différentes prises de vue caméra et améliorer l'interface simulant l'affichage du texte saisi avec le Keycube dans une vidéo POV.
+Expérimenter avec différentes prises de vue caméra et améliorer l'interface simulant l'affichage du texte saisi avec le keycube dans une vidéo POV.
 
 ## Livrables :
 
@@ -57,7 +57,7 @@ Structurer les méthodes développées afin de créer un processus de production
 # Semaine 11 - Production d'une vidéo démonstrative
 
 ## Objectif : 
-Mettre en application le pipeline développé afin de produire une vidéo POV démontrant une situation d'utilisation du Keycube.
+Mettre en application le pipeline développé afin de produire une vidéo POV démontrant une situation d'utilisation du keycube.
 
 ## Livrables :
 
@@ -99,7 +99,7 @@ Améliorer le processus de production en fonction des résultats obtenus. Explor
 # Semaine 15 - Finalisation de la documentation
 
 ## Objectif :
-Regrouper et organiser la documentation technique développée durant le stage afin de permettre aux futurs étudiants et membres de l'équipe Keycube de reproduire facilement les effets et les méthodes utilisés.
+Regrouper et organiser la documentation technique développée durant le stage afin de permettre aux futurs étudiants et membres de l'équipe keycube de reproduire facilement les effets et les méthodes utilisés.
 
 ## Livrables :
 
