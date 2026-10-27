@@ -38,11 +38,11 @@ L'interface est placée sur une piste supérieure à celle de la vidéo original
 
 ### 2.2 Séparation de l'interface et du texte
 
-Initialement, le texte et l'arrière-plan de l'interface étaient regroupés dans un même Title Clip.
+- Initialement, le texte et l'arrière-plan de l'interface étaient regroupés dans un même Title Clip.
 
-Cette approche a rapidement posé problème lors de l'utilisation d'un masque : celui-ci cachait simultanément le texte et les éléments graphiques de l'interface.
+- Cette approche a rapidement posé problème lors de l'utilisation d'un masque : celui-ci cachait simultanément le texte et les éléments graphiques de l'interface.
 
-La solution retenue a été de séparer les différents éléments sur plusieurs pistes vidéo :
+- La solution retenue a été de séparer les différents éléments sur plusieurs pistes vidéo :
 
 - **V1 — Vidéo POV :** séquence originale.
 - **V2 — Interface :** rectangle semi-transparent et éléments graphiques statiques.
@@ -55,7 +55,7 @@ Cette structure permet de modifier et d'animer chaque élément sans affecter le
 
 Pour simuler la saisie de texte, une phrase complète a été placée dans un Title Clip transparent.
 
-L'effet **Rectangular Alpha Mask** a ensuite été appliqué au clip afin de contrôler la portion du texte visible.
+L'effet [Rectangular Alpha Mask](https://docs.kdenlive.org/en/effects_and_filters/video_effects/alpha_mask_keying/rectangular_alpha_mask.html) a ensuite été appliqué au clip afin de contrôler la portion du texte visible.
 
 La largeur du masque est animée à l'aide d'images clés (*keyframes*) pour révéler progressivement les caractères.
 
@@ -73,17 +73,17 @@ Cette méthode permet de simuler la saisie de texte sans devoir créer un Title 
 
 ### 2.4 Création et animation du curseur
 
-Un second Title Clip a été créé pour afficher uniquement le caractère `|`, utilisé comme curseur.
+- Un second Title Clip a été créé pour afficher uniquement le caractère `|`, utilisé comme curseur.
 
-Ce clip est placé sur une piste distincte au-dessus du texte.
+- Ce clip est placé sur une piste distincte au-dessus du texte.
 
-Sa position horizontale est animée à l'aide d'images clés afin que le curseur se déplace à mesure que les caractères apparaissent.
+- Sa position horizontale est animée à l'aide de keyframes afin que le curseur se déplace à mesure que les caractères apparaissent.
 
-Comme pour le masque de texte, l'interpolation **Discrete** a été utilisée afin que le curseur change instantanément de position après chaque frappe.
+- Comme pour le masque de texte, l'interpolation **Discrete** a été utilisée afin que le curseur change instantanément de position après chaque frappe.
 
-Une animation d'opacité a également été ajoutée afin de faire clignoter le curseur.
+- Une animation d'opacité a également été ajoutée afin de faire clignoter le curseur.
 
-Cet effet contribue à donner à l'interface l'apparence d'un véritable terminal informatique.
+- Cet effet contribue à donner à l'interface l'apparence d'un véritable terminal informatique.
 
 ---
 
