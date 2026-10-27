@@ -1,6 +1,6 @@
 # Présentation
 
-Ce calendrier présente la planification des activités prévues dans le cadre du projet Keycube Vidéo pour le cours 8INF319 du baccalauréat en informatique à l'Université du Québec à Chicoutimi (UQAC).
+Ce calendrier présente la planification des activités prévues dans le cadre du **projet Keycube Vidéo** pour le cours 8INF319 du baccalauréat en informatique à l'Université du Québec à Chicoutimi (UQAC).
 
 Le calendrier s'échelonne sur une période de 10 semaines. les premières semaines ont étés utilisées pour élaborer le projet.
 
