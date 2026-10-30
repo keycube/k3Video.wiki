@@ -31,3 +31,37 @@ Différents champs de vision ont été considérés afin de déterminer lequel c
 Le mode **SuperView** a été retenu puisqu'il permet de capturer une portion importante de l'environnement tout en conservant les mains et le keycube dans le cadre.
 
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/e96923e9-3a16-44cb-a66c-44e94917ed4d" />
+
+## Limitations 
+
+- Il est nécessaire de tenir le cube un peu plus loin du corps que naturellement confortable, sinon le cube est trop près de la caméra.
+- L'angle de vue avec le harnais place le cube au centre du champ de vison de la caméra.
+<img width="798" height="445" alt="image" src="https://github.com/user-attachments/assets/98ad9e8f-a86b-4865-a61a-372df487a765" />
+
+
+# Test — Rotoscopie pour améliorer la profondeur de l'interface
+
+## Objectif : Vérifier s'il est possible de placer l'interface virtuelle derrière les mains et le keycube afin de renforcer l'illusion de profondeur.
+
+Procédure :
+
+- Duplication de la séquence POV sur une piste supérieure.
+
+- Application de l'effet Rotoscoping dans Kdenlive.
+
+- Création d'un masque autour des mains et du keycube.
+
+- Superposition des différentes pistes pour placer l'interface derrière les éléments détourés.
+
+Observations :
+
+<img width="887" height="503" alt="image" src="https://github.com/user-attachments/assets/f2bf0db1-73fc-4c98-8523-1f1fdd0cbe3d" />
+
+
+Le test a permis de créer une illusion de profondeur en faisant apparaître les mains et le cube devant l'interface virtuelle. Cependant, le détourage manuel manque de précision lorsque les mains sont en mouvement. Des zones indésirables demeurent visibles autour des contours.
+
+L'animation du masque nécessiterait de nombreux ajustements à l'aide de keyframes, ce qui représente un travail considérable pour une courte séquence.
+
+Conclusion :
+
+La rotoscopie manuelle est techniquement réalisable dans Kdenlive, mais elle est peu adaptée à la production rapide de vidéos POV impliquant des mouvements complexes des mains. Une solution de masquage automatisé ou un repositionnement de l'interface serait préférable.
