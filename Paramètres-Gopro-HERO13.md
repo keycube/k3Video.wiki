@@ -43,7 +43,7 @@ Le mode **SuperView** a été retenu puisqu'il permet de capturer une portion im
 
 ## Objectif : Vérifier s'il est possible de placer l'interface virtuelle derrière les mains et le keycube afin de renforcer l'illusion de profondeur.
 
-Procédure :
+**Procédure :**
 
 - Duplication de la séquence POV sur une piste supérieure.
 
@@ -53,7 +53,7 @@ Procédure :
 
 - Superposition des différentes pistes pour placer l'interface derrière les éléments détourés.
 
-Observations :
+**Observations :**
 
 <img width="887" height="503" alt="image" src="https://github.com/user-attachments/assets/f2bf0db1-73fc-4c98-8523-1f1fdd0cbe3d" />
 
@@ -65,3 +65,5 @@ L'animation du masque nécessiterait de nombreux ajustements à l'aide de keyfra
 Conclusion :
 
 La rotoscopie manuelle est techniquement réalisable dans Kdenlive, mais elle est peu adaptée à la production rapide de vidéos POV impliquant des mouvements complexes des mains. Une solution de masquage automatisé ou un repositionnement de l'interface serait préférable.
+
+_**Il serait probablement idéal de simplement modifier l'angle de vue pour avoir le cube plus au bas de l'écran ou réduire la taille de l'interface graphique.**_
