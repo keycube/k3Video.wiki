@@ -40,7 +40,37 @@ On voit que le Chroma Key fonctionne pour retirer un fond bleu et ainsi conserve
 - Pour valider ce test, J'ai simplement fait un enregistrement d'écran de ma timeline Shotcut où j'ai fait une animation de texte avec un fond de couleur.
 <img width="2187" height="882" alt="image" src="https://github.com/user-attachments/assets/f46ab6e4-e466-416a-bcab-dad2ff48b959" />
 
-Le test fonctionne. Par contre, la clarté du texte est un peu réduite. Peut-être à cause de la résolution d'enregistrement.
+_** Le test fonctionne. Par contre, la clarté du texte est un peu réduite. On peut voir un peu de la couleur de fond encore autour des lettres**_
+
+## Chroma Key Kdenlive
+- L'effet [Chroma Key](https://docs.kdenlive.org/en/effects_and_filters/video_effects/alpha_mask_keying/chroma_key.html) est également disponible dans Kdenlive
+
+<img width="794" height="446" alt="image" src="https://github.com/user-attachments/assets/439047ce-ca9f-40f2-a16e-4d53ad28fc42" />
+<img width="698" height="195" alt="image" src="https://github.com/user-attachments/assets/bd2cd1d5-e51c-4b8e-ae04-86e6cc51786e" />
+
+On voit que le résultat est similaire à celui de Shotcut : 
+-  Les lettres manquent de définition
+- Résidus de la couleur de fond autour des lettres
+
+## Test avec plus gros texte
+
+_**Le résultat est déjà plus concluant, on voit que les contours du texte sont déjà mieux définis.**_
+
+### Pistes d'amélioration
+
+- S'assurer d'enregistrer en 4k pour conserver la plus grande de qualité possible
+  - La résolution de ce clip sur lequel le Chroma Key est utilisé est seulement de 1348 x 756 pixels
+- Utiliser un fond vert, les chroma Key ont peut-être plus de facilité avec ceux-ci
+
+<img width="620" height="143" alt="image" src="https://github.com/user-attachments/assets/5c7289b9-a4be-43b5-ac38-1becc4be4dc6" />
+
+<img width="1388" height="777" alt="image" src="https://github.com/user-attachments/assets/9ff623a0-bee6-411a-8e70-a2df5c3db306" />
+
+
+
+
+
+
 
 
 
