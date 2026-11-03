@@ -193,21 +193,20 @@ Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizont
 ### Vertical
 **Paramètres timeline :**
 - Résolution : 9:16  (1080 x 1920 pixels)
-- framerate : 23.976 fps
+- framerate : 30 fps
 
 **Observations :**
-- Visibilité des mains et du keycube : Le cube et les mains sont visibles mais pas optimal
+- Visibilité des mains et du keycube : Le cube et les mains sont parfaitement visibles
 - Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
-- Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individus fait des mouvement plus brusque ou court
+- Autres observations : Le cube est parfaitement dans le cadre. Il peut arriver qu'il sorte du cadre à gauche ou à droite lorsque que le sujet court.
 
-**Résultat à la marche**
-<img width="1685" height="945" alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
+**Résultat**
+<img width="531" height="944" alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
 
-**Résultat en courant**
-<img width="1681" height="942" alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
 
 **Conclusion : **
-Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
+Il est totalement possible d'utiliser une vidéo tournée au format 8:7 pour transformer en vidéo POV verticale.
+
 # Comparaison des angles de vue
 
 Cette section permettra de comparer les résultats des différents tests.
