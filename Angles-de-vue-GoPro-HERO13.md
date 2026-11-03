@@ -16,38 +16,64 @@ Les paramètres suivants serviront de référence pour les différents tests.
 | Paramètre | Valeur |
 |---|---|
 | Caméra | GoPro HERO13 Black |
-| Résolution | À définir |
+| Résolution | 4k |
 | Fréquence d'images | 24 FPS |
-| Stabilisation | À définir |
+| Stabilisation | Activé |
 | Format d'enregistrement | À définir |
 | Position de la caméra | POV |
-| Éclairage | À définir |
+| Éclairage | Naturel |
 
 # 2. Tests des angles de vue
 
-## Test 1 — SuperView
+## Test 1 — HyperView
+
+**Objectif :** Évaluer le rendu du mode HyperView pour une vidéo POV du keycube.
+
+**Paramètres :**
+- Angle de vue : HyperView
+- Résolution : 4k
+- Format : 16:9
+- Position de la caméra : Torse
+
+**Résultat visuel :**
+
+<img width="1682" height="948" alt="image" src="https://github.com/user-attachments/assets/0d69873e-9a5b-428d-bee6-853c6c164318" />
+
+**Observations :**
+- Visibilité des mains et du keycube : Bien visibles
+- Distorsion de l'image : Distortion importante sur les côtés
+- Espace disponible pour l'interface virtuelle : Espace amplement suffisant
+- Autres observations : La distortion est surtout visible en espaces clos. 
+
+**Conclusion :**
+
+Le mode HyperView peut être une solution très intéressante pour s'assurer de ne rien manquer dans le champ de vision. Le cube est bien visible malgré des mouvement imprévus. Le mode est donc intéressant pour une utilisation rapide où on veut être certain de ne rien manquer.
+
+
+## Test 2 — SuperView
 
 **Objectif :** Évaluer le rendu du mode SuperView pour une vidéo POV du keycube.
 
 **Paramètres :**
 - Angle de vue : SuperView
-- Résolution :
-- Format :
-- Position de la caméra :
+- Résolution : 4k
+- Format : 16:9
+- Position de la caméra : Torse
 
 **Résultat visuel :**
 
-![Test SuperView](images/test-superview.jpg)
+<img width="1677" height="941" alt="image" src="https://github.com/user-attachments/assets/6102461e-d1e6-40ec-ae6e-a916c0717993" />
 
 **Observations :**
-- Visibilité des mains et du keycube :
-- Distorsion de l'image :
-- Espace disponible pour l'interface virtuelle :
+- Visibilité des mains et du keycube : Les mains sont bien visibles, il peut arriver qu'une partie du cube sorte du champ de vision mais cela est minime.
+- Distorsion de l'image : Une bonne distortion peut être perçu surtout en espace clos. (Le long d'un mur par exemple)
+- Espace disponible pour l'interface virtuelle : Espace amplement suffisant pour l'interface visuelle.
 - Autres observations :
 
 **Conclusion :**
 
-À compléter.
+Le mode SuperView est un mode très intéressant pour conserver une bonne partie du champ de vision tout en ayant un look un peu moins exagéré que HyperView.
+
 
 ---
 
@@ -57,23 +83,23 @@ Les paramètres suivants serviront de référence pour les différents tests.
 
 **Paramètres :**
 - Angle de vue : Wide
-- Résolution :
-- Format :
-- Position de la caméra :
+- Résolution : 4k
+- Format : 16:9
+- Position de la caméra : Torse
 
 **Résultat visuel :**
 
-![Test Wide](images/test-wide.jpg)
+<img width="1680" height="933" alt="image" src="https://github.com/user-attachments/assets/31bfc871-ad4f-4d83-8a08-56bcaed8ff80" />
 
 **Observations :**
-- Visibilité des mains et du keycube :
-- Distorsion de l'image :
-- Espace disponible pour l'interface virtuelle :
-- Autres observations :
+- Visibilité des mains et du keycube : Les mains sont bien visible (il à fallu incliné la caméra un peu vers le bas pour bien voir le cube et les mains)
+- Distorsion de l'image : Distortion minime
+- Espace disponible pour l'interface virtuelle : Espace très réduit pour l'interface visuelle
+- Autres observations : 
 
 **Conclusion :**
 
-À compléter.
+Le mode wide n'est pas une bonne option pour les vidéos POV avec la caméra positionné sur le torse. On manque clairement d'angle de vue et d'espace pour l'interface visuelle.
 
 ---
 
