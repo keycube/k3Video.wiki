@@ -166,8 +166,48 @@ Malgré l'espace disponible pour l'interface visuelle et la réduction important
 
 Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la création de vidéo horizontal à réutiliser en vertical. Il restera à tester dans le logiciel de montage la création de vidéo horizontal et vertical pour confirmer.
 
----
 
+## Conversion du 8:7 en format 16:9 et 9:16 (horizontal et vertical)
+
+**Objectif :** tester si les vidéos enregistrées en 8:7 peuvent être utilisés en format 16:9 et 9:16
+
+### Horizontal
+**Paramètres timeline :**
+- Résolution : 4k (3840 x 1960 pixels)
+- framerate : 23.976 fps
+
+**Observations :**
+- Visibilité des mains et du keycube : Le cube et les mains sont visibles mais pas optimal
+- Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
+- Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individus fait des mouvement plus brusque ou court
+
+**Résultat à la marche**
+<img width="1685" height="945" alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
+
+**Résultat en courant**
+<img width="1681" height="942" alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
+
+**Conclusion : **
+Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
+
+### Vertical
+**Paramètres timeline :**
+- Résolution : 9:16  (1080 x 1920 pixels)
+- framerate : 23.976 fps
+
+**Observations :**
+- Visibilité des mains et du keycube : Le cube et les mains sont visibles mais pas optimal
+- Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
+- Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individus fait des mouvement plus brusque ou court
+
+**Résultat à la marche**
+<img width="1685" height="945" alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
+
+**Résultat en courant**
+<img width="1681" height="942" alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
+
+**Conclusion : **
+Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
 # Comparaison des angles de vue
 
 Cette section permettra de comparer les résultats des différents tests.
