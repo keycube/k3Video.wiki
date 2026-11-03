@@ -9,7 +9,7 @@ Les tests permettront notamment de :
 - Comparer les formats horizontal (16:9) et vertical (9:16).
 - Vérifier s'il est possible de produire les deux formats à partir d'un même enregistrement.
 
-# 1. Paramètres de référence
+# Paramètres de référence
 
 Les paramètres suivants serviront de référence pour les différents tests.
 
@@ -23,7 +23,21 @@ Les paramètres suivants serviront de référence pour les différents tests.
 | Position de la caméra | POV |
 | Éclairage | Naturel |
 
-# 2. Tests des angles de vue
+## Contraintes des tests
+**Les tests suivants sont réalisé gâce à un harnais de corps de caméra d'action.**
+
+<img width="1448" height="908" alt="image" src="https://github.com/user-attachments/assets/9007d65d-91b6-4a95-a447-392a1e230a8f" />
+
+
+**Pour assurer la visibilité du cube, il es nécessaire de le tenir à une certaine distance du corps comme démotré dans la photo suivante : **
+
+<img width="1437" height="879" alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
+
+**Il est préférable d'éviter de tenir le cube trop près du corps comme dans la photo suivante : **
+
+<img width="1397" height="800" alt="image" src="https://github.com/user-attachments/assets/5b5a68bd-c0ef-4346-ad8d-06f6a5f5b01f" />
+
+# Tests des angles de vue
 
 ## Test 1 — HyperView
 
@@ -127,9 +141,34 @@ Le mode wide n'est pas une bonne option pour les vidéos POV avec la caméra pos
 
 Malgré l'espace disponible pour l'interface visuelle et la réduction importante de distortion. Le mode linéaire est pratiquement inutilisable pour la vidéo POV du keycube puisqu'on ne voit pas le keycube dans son entièreté et le champ de vision est très réduit.
 
+## Test 5 — Format 8:7
+
+**Objectif :** Évaluer le rendu du format d'enregistrement 8:7 (Carré)
+
+**Paramètres :**
+- Angle de vue : Large (automatique)
+- Résolution : 4k
+- Format : 8:7
+- Position de la caméra : Torse
+
+**Résultat visuel :**
+
+<img width="1679" height="944" alt="image" src="https://github.com/user-attachments/assets/b453fa24-904a-4bb7-9fd8-d0c7b39dcbb2" />
+
+
+**Observations :**
+- Visibilité des mains et du keycube : Visibilité des mains amplement suffisante
+- Distorsion de l'image : Distorion faible
+- Espace disponible pour l'interface virtuelle : Espace suffisement disponible
+- Autres observations : Bon ratio entre horizontal et vertical
+
+**Conclusion :**
+
+Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la création de vidéo horizontal à réutiliser en vertical. Il restera à tester dans le logiciel de montage la création de vidéo horizontal et vertical pour confirmer.
+
 ---
 
-# 3. Comparaison des angles de vue
+# Comparaison des angles de vue
 
 Cette section permettra de comparer les résultats des différents tests.
 
@@ -150,13 +189,13 @@ Cette section permettra de comparer les résultats des différents tests.
 
 À compléter.
 
-# 4. Exploration des formats horizontal et vertical
+# Exploration des formats horizontal et vertical
 
 ## Objectif
 
 Déterminer s'il est possible d'utiliser un seul enregistrement pour produire une vidéo horizontale (16:9) et une vidéo verticale (9:16), tout en conservant une bonne visibilité du keycube, des mains et de l'interface virtuelle.
 
-## Test 4 — Conversion horizontal vers vertical
+## Test 5 — Conversion horizontal vers vertical
 
 **Objectif :** Vérifier si une vidéo enregistrée en 16:9 peut être recadrée en 9:16 sans perdre les éléments importants.
 
