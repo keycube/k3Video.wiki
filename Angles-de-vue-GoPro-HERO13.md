@@ -77,7 +77,7 @@ Le mode SuperView est un mode très intéressant pour conserver une bonne partie
 
 ---
 
-## Test 2 — Wide (Large)
+## Test 3 — Wide (Large)
 
 **Objectif :** Comparer le mode Wide au mode SuperView.
 
@@ -103,29 +103,29 @@ Le mode wide n'est pas une bonne option pour les vidéos POV avec la caméra pos
 
 ---
 
-## Test 3 — Linear (Linéaire)
+## Test 4 — Linear (Linéaire)
 
 **Objectif :** Évaluer le rendu du mode Linear et vérifier si la réduction de la distorsion améliore la présentation du keycube.
 
 **Paramètres :**
 - Angle de vue : Linear
-- Résolution :
-- Format :
-- Position de la caméra :
+- Résolution : 4k
+- Format : 16:9
+- Position de la caméra : Torse
 
 **Résultat visuel :**
 
-![Test Linear](images/test-linear.jpg)
+<img width="1684" height="934" alt="image" src="https://github.com/user-attachments/assets/845bcb40-546a-440f-a991-1c38ca31bf43" />
 
 **Observations :**
-- Visibilité des mains et du keycube :
-- Distorsion de l'image :
-- Espace disponible pour l'interface virtuelle :
-- Autres observations :
+- Visibilité des mains et du keycube : Visibilité des mains réduite considérablement.
+- Distorsion de l'image : Aucune distorion.
+- Espace disponible pour l'interface virtuelle : Espace relativement disponible
+- Autres observations : 
 
 **Conclusion :**
 
-À compléter.
+Malgré l'espace disponible pour l'interface visuelle et la réduction importante de distortion. Le mode linéaire est pratiquement inutilisable pour la vidéo POV du keycube puisqu'on ne voit pas le keycube dans son entièreté et le champ de vision est très réduit.
 
 ---
 
