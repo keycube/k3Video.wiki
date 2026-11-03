@@ -187,7 +187,7 @@ Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la cr
 **Résultat en courant**
 <img width="1681" height="942" alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
 
-**Conclusion : **
+**Conclusion :**
 Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
 
 ### Vertical
@@ -200,11 +200,13 @@ Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizont
 - Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
 - Autres observations : Le cube est parfaitement dans le cadre. Il peut arriver qu'il sorte du cadre à gauche ou à droite lorsque que le sujet court.
 
-**Résultat**
+**Résultat :**
+
 <img width="531" height="944" alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
 
+ 
+**Conclusion :** 
 
-**Conclusion : **
 Il est totalement possible d'utiliser une vidéo tournée au format 8:7 pour transformer en vidéo POV verticale.
 
 # Comparaison des angles de vue
