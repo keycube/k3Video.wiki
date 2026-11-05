@@ -241,26 +241,20 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 4. Recadrer l'image pour conserver les mains et le keycube.
 5. Évaluer les pertes visuelles causées par le recadrage.
 
-**Résultat horizontal :**
-
-![Résultat horizontal](images/test-horizontal.jpg)
 
 **Résultat vertical :**
 
-![Résultat vertical](images/test-horizontal-vers-vertical.jpg)
+<img width="541" height="948" alt="image" src="https://github.com/user-attachments/assets/7d87b26b-fb6e-4240-8001-58186f703b69" />
 
 **Observations :**
-- Perte de contenu sur les côtés :
-- Visibilité des mains et du keycube :
-- Espace disponible pour l'interface :
-- Qualité du résultat :
-- Autres observations :
+- Visibilité des mains et du keycube : Correcte
+- Espace disponible pour l'interface : Bonne
+- Qualité du résultat : non-optimal
 
 **Conclusion :**
 
-À compléter.
+Le résultat ne donne pas un rendu de qualité. Il est préférable de tourner au format 8:7 pour le contenu voulant être utilisé en horizontal et vertical.
 
----
 
 ## Test 5 — Conversion vertical vers horizontal
 
