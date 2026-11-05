@@ -213,22 +213,16 @@ Il est totalement possible d'utiliser une vidéo tournée au format 8:7 pour tra
 
 Cette section permettra de comparer les résultats des différents tests.
 
-| Critère | SuperView | Wide | Linear |
+| Critère | HyperView | SuperView | Wide | Linear |
 |---|---|---|---|
-| Visibilité des mains | | | |
-| Visibilité du keycube | | | |
-| Distorsion | | | |
-| Espace pour l'interface | | | |
-| Rendu POV naturel | | | |
-| Appréciation générale | | | |
+| Visibilité des mains /keycube |Bonne | Bonne | Correcte | mauvaise |
+| Distorsion | Importante |  | peu | neutre |
+| Espace pour l'interface | Excellente | Excellente | Correcte | mauvaise |
 
 **Angle de vue privilégié :**
 
-À compléter.
+L'angle de vue à privilégier est le SuperView à cause de son excellente visibilité des mains/keycube et de l'espace disponible pour l'interface tout en ayant pas un angle trop large ou non naturel.
 
-**Justification :**
-
-À compléter.
 
 # Exploration des formats horizontal et vertical
 
@@ -281,77 +275,16 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 
 **Résultat vertical :**
 
-![Résultat vertical](images/test-vertical.jpg)
-
-**Résultat horizontal :**
-
-![Résultat horizontal](images/test-vertical-vers-horizontal.jpg)
+<img width="1631" height="910" alt="image" src="https://github.com/user-attachments/assets/47861f45-1e12-4085-8e75-78098793b28c" />
 
 **Observations :**
-- Perte de contenu :
-- Visibilité des mains et du keycube :
-- Espace disponible pour l'interface :
-- Qualité du résultat :
-- Autres observations :
+- Perte de contenu : Importante
+- Visibilité des mains et du keycube : faible
+- Espace disponible pour l'interface : faible
+- Qualité du résultat : pauvre
 
-**Conclusion :**
+**Conclusion :** Le résulat démontre qu'il n'est pas possible d'utiliser une vidéo verticale pour créer du contenu horizontale sans considérablement réduire le champ de vision. 
 
-À compléter.
-
----
-
-## Test 6 — Enregistrement en format 8:7
-
-**Objectif :** Vérifier si l'enregistrement en 8:7 permet de produire plus facilement des vidéos horizontales et verticales à partir d'une seule prise.
-
-**Procédure :**
-1. Configurer la GoPro en format 8:7.
-2. Enregistrer une séquence POV.
-3. Importer la séquence dans le logiciel de montage.
-4. Produire une version horizontale (16:9).
-5. Produire une version verticale (9:16).
-6. Comparer les résultats.
-
-**Image originale (8:7) :**
-
-![Résultat 8:7](images/test-8-7.jpg)
-
-**Version horizontale :**
-
-![Résultat 16:9](images/test-8-7-horizontal.jpg)
-
-**Version verticale :**
-
-![Résultat 9:16](images/test-8-7-vertical.jpg)
-
-**Observations :**
-- Flexibilité du recadrage :
-- Visibilité des éléments importants :
-- Espace pour l'interface virtuelle :
-- Qualité des deux formats :
-- Autres observations :
-
-**Conclusion :**
-
-À compléter.
-
-# 5. Comparaison des formats
-
-| Critère | 16:9 vers 9:16 | 9:16 vers 16:9 | 8:7 vers les deux |
-|---|---|---|---|
-| Facilité de conversion | | | |
-| Perte de contenu | | | |
-| Visibilité du keycube | | | |
-| Espace pour l'interface | | | |
-| Qualité générale | | | |
-
-**Format d'enregistrement privilégié :**
-
-À compléter.
-
-**Justification :**
-
-À compléter.
 
 # 6. Conclusion générale
 
