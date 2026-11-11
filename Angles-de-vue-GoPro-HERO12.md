@@ -26,16 +26,16 @@ Les paramètres suivants serviront de référence pour les différents tests.
 ## Contraintes des tests
 **Les tests suivants sont réalisé gâce à un harnais de corps de caméra d'action.**
 
-<img width="1448" height="908" alt="image" src="https://github.com/user-attachments/assets/9007d65d-91b6-4a95-a447-392a1e230a8f" />
+<img alt="image" src="https://github.com/user-attachments/assets/9007d65d-91b6-4a95-a447-392a1e230a8f" />
 
 
 **Pour assurer la visibilité du cube, il es nécessaire de le tenir à une certaine distance du corps comme démotré dans la photo suivante : **
 
-<img width="1437" height="879" alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
+<img alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
 
 **Il est préférable d'éviter de tenir le cube trop près du corps comme dans la photo suivante : **
 
-<img width="1397" height="800" alt="image" src="https://github.com/user-attachments/assets/5b5a68bd-c0ef-4346-ad8d-06f6a5f5b01f" />
+<img alt="image" src="https://github.com/user-attachments/assets/5b5a68bd-c0ef-4346-ad8d-06f6a5f5b01f" />
 
 # Tests des angles de vue
 
@@ -51,7 +51,7 @@ Les paramètres suivants serviront de référence pour les différents tests.
 
 **Résultat visuel :**
 
-<img width="1682" height="948" alt="image" src="https://github.com/user-attachments/assets/0d69873e-9a5b-428d-bee6-853c6c164318" />
+<img alt="image" src="https://github.com/user-attachments/assets/0d69873e-9a5b-428d-bee6-853c6c164318" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Bien visibles
@@ -76,7 +76,7 @@ Le mode HyperView peut être une solution très intéressante pour s'assurer de 
 
 **Résultat visuel :**
 
-<img width="1677" height="941" alt="image" src="https://github.com/user-attachments/assets/6102461e-d1e6-40ec-ae6e-a916c0717993" />
+<img alt="image" src="https://github.com/user-attachments/assets/6102461e-d1e6-40ec-ae6e-a916c0717993" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Les mains sont bien visibles, il peut arriver qu'une partie du cube sorte du champ de vision mais cela est minime.
@@ -103,7 +103,7 @@ Le mode SuperView est un mode très intéressant pour conserver une bonne partie
 
 **Résultat visuel :**
 
-<img width="1680" height="933" alt="image" src="https://github.com/user-attachments/assets/31bfc871-ad4f-4d83-8a08-56bcaed8ff80" />
+<img alt="image" src="https://github.com/user-attachments/assets/31bfc871-ad4f-4d83-8a08-56bcaed8ff80" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Les mains sont bien visible (il à fallu incliné la caméra un peu vers le bas pour bien voir le cube et les mains)
@@ -129,7 +129,7 @@ Le mode wide n'est pas une bonne option pour les vidéos POV avec la caméra pos
 
 **Résultat visuel :**
 
-<img width="1684" height="934" alt="image" src="https://github.com/user-attachments/assets/845bcb40-546a-440f-a991-1c38ca31bf43" />
+<img alt="image" src="https://github.com/user-attachments/assets/845bcb40-546a-440f-a991-1c38ca31bf43" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Visibilité des mains réduite considérablement.
@@ -153,7 +153,7 @@ Malgré l'espace disponible pour l'interface visuelle et la réduction important
 
 **Résultat visuel :**
 
-<img width="1679" height="944" alt="image" src="https://github.com/user-attachments/assets/b453fa24-904a-4bb7-9fd8-d0c7b39dcbb2" />
+<img alt="image" src="https://github.com/user-attachments/assets/b453fa24-904a-4bb7-9fd8-d0c7b39dcbb2" />
 
 
 **Observations :**
@@ -182,10 +182,10 @@ Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la cr
 - Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individus fait des mouvement plus brusque ou court
 
 **Résultat à la marche**
-<img width="1685" height="945" alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
+<img alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
 
 **Résultat en courant**
-<img width="1681" height="942" alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
+<img alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
 
 **Conclusion :**
 Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
@@ -202,7 +202,7 @@ Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizont
 
 **Résultat :**
 
-<img width="531" height="944" alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
+<img alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
 
  
 **Conclusion :** 
@@ -244,7 +244,7 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 
 **Résultat vertical :**
 
-<img width="541" height="948" alt="image" src="https://github.com/user-attachments/assets/7d87b26b-fb6e-4240-8001-58186f703b69" />
+<img alt="image" src="https://github.com/user-attachments/assets/7d87b26b-fb6e-4240-8001-58186f703b69" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Correcte
@@ -269,7 +269,7 @@ Le résultat ne donne pas un rendu de qualité. Il est préférable de tourner a
 
 **Résultat vertical :**
 
-<img width="1631" height="910" alt="image" src="https://github.com/user-attachments/assets/47861f45-1e12-4085-8e75-78098793b28c" />
+<img alt="image" src="https://github.com/user-attachments/assets/47861f45-1e12-4085-8e75-78098793b28c" />
 
 **Observations :**
 - Perte de contenu : Importante
