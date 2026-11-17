@@ -210,6 +210,8 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 
 **Objectif :** Vérifier si une vidéo enregistrée en 16:9 peut être recadrée en 9:16 sans perdre les éléments importants.
 
+**Mode d'enregistrement :** Le mode Hyperview est utilisé pour se donner le plus grand angle de vue possible pour faciliter la conversion au format vertical.
+
 **Procédure :**
 1. Enregistrer une séquence POV en format horizontal.
 2. Importer la séquence dans un logiciel de montage.
@@ -217,7 +219,7 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 4. Recadrer l'image pour conserver les mains et le keycube.
 5. Évaluer les pertes visuelles causées par le recadrage.
 
-**Image originale horizontale :**
+**Image originale horizontale Hyperview :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/fd1ffa0b-2238-4163-a5ac-8e0bf6c0b8d9" />
 
@@ -246,7 +248,12 @@ Le résultat ne donne pas un rendu de qualité. Il est préférable de tourner a
 4. Adapter le cadrage.
 5. Évaluer les pertes visuelles.
 
-**Résultat de conversion vers horizontal :**
+**Image originale verticale :** 
+
+<img alt="image" src="https://github.com/user-attachments/assets/90803981-66b8-4ff1-b92c-b08a2d0b7993" />
+
+
+**Résultat de conversion vers format horizontal :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/47861f45-1e12-4085-8e75-78098793b28c" />
 
