@@ -24,11 +24,16 @@ L'objectif est d'obtenir une image de bonne qualité avec un champ de vision suf
 | Stabilisation | HyperSmooth | Réduit les vibrations et les mouvements brusques de la caméra. |
 | Balance des blancs | Automatique | Permet de s'adapter aux changements d'éclairage pendant les prises de vues. |
 
-# Choix du champ de vision — SuperView
+# Choix du champ de vision pour test initiaux — SuperView
 
 Différents champs de vision ont été considérés afin de déterminer lequel convenait le mieux aux séquences POV.
 
-Le mode **SuperView** a été retenu puisqu'il permet de capturer une portion importante de l'environnement tout en conservant les mains et le keycube dans le cadre.
+Le mode **SuperView** a été retenu pour les tests initiaux puisqu'il permet de capturer une portion importante de l'environnement tout en conservant les mains et le keycube dans le cadre.
+
+_**Des tests plus approfondis nous ont permis de déterminer que le mode Hyperview est plutôt à privilégier :**_ Voir la page 
+[[Angles de vue GoPro HERO12]] pour les test approfondis
+
+
 
 <img width="797" height="449" alt="image" src="https://github.com/user-attachments/assets/e96923e9-3a16-44cb-a66c-44e94917ed4d" />
 
