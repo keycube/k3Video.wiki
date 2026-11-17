@@ -11,29 +11,29 @@ Les tests permettront notamment de :
 
 # Paramètres de référence
 
-Les paramètres suivants serviront de référence pour les différents tests.
+Les paramètres suivants seront les mêmes pour chaque test, seul le mode d'enregistrement changera pour tester les angles de vue (Hyperview, Superview, Wide, Linear et 8:7).
 
 | Paramètre | Valeur |
 |---|---|
-| Caméra | GoPro HERO13 Black |
+| Caméra | GoPro HERO12 Black |
 | Résolution | 4k |
 | Fréquence d'images | 24 FPS |
 | Stabilisation | Activé |
-| Format d'enregistrement | À définir |
+| Mode d'enregistrement | À définir |
 | Position de la caméra | POV |
 | Éclairage | Naturel |
 
 ## Contraintes des tests
-**Les tests suivants sont réalisé gâce à un harnais de corps de caméra d'action.**
+**Les tests suivants sont réalisé grâce à un harnais de corps de caméra d'action.**
 
 <img alt="image" src="https://github.com/user-attachments/assets/9007d65d-91b6-4a95-a447-392a1e230a8f" />
 
 
-**Pour assurer la visibilité du cube, il es nécessaire de le tenir à une certaine distance du corps comme démotré dans la photo suivante : **
+**Pour assurer la visibilité du cube, il es nécessaire de le tenir à une certaine distance du corps comme démontré dans la photo suivante :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
 
-**Il est préférable d'éviter de tenir le cube trop près du corps comme dans la photo suivante : **
+**Il est préférable d'éviter de tenir le cube trop près du corps comme dans la photo suivante :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/5b5a68bd-c0ef-4346-ad8d-06f6a5f5b01f" />
 
@@ -42,12 +42,6 @@ Les paramètres suivants serviront de référence pour les différents tests.
 ## Test 1 — HyperView
 
 **Objectif :** Évaluer le rendu du mode HyperView pour une vidéo POV du keycube.
-
-**Paramètres :**
-- Angle de vue : HyperView
-- Résolution : 4k
-- Format : 16:9
-- Position de la caméra : Torse
 
 **Résultat visuel :**
 
@@ -68,12 +62,6 @@ Le mode HyperView peut être une solution très intéressante pour s'assurer de 
 
 **Objectif :** Évaluer le rendu du mode SuperView pour une vidéo POV du keycube.
 
-**Paramètres :**
-- Angle de vue : SuperView
-- Résolution : 4k
-- Format : 16:9
-- Position de la caméra : Torse
-
 **Résultat visuel :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/6102461e-d1e6-40ec-ae6e-a916c0717993" />
@@ -88,18 +76,9 @@ Le mode HyperView peut être une solution très intéressante pour s'assurer de 
 
 Le mode SuperView est un mode très intéressant pour conserver une bonne partie du champ de vision tout en ayant un look un peu moins exagéré que HyperView.
 
-
----
-
 ## Test 3 — Wide (Large)
 
 **Objectif :** Comparer le mode Wide au mode SuperView.
-
-**Paramètres :**
-- Angle de vue : Wide
-- Résolution : 4k
-- Format : 16:9
-- Position de la caméra : Torse
 
 **Résultat visuel :**
 
@@ -115,17 +94,9 @@ Le mode SuperView est un mode très intéressant pour conserver une bonne partie
 
 Le mode wide n'est pas une bonne option pour les vidéos POV avec la caméra positionné sur le torse. On manque clairement d'angle de vue et d'espace pour l'interface visuelle.
 
----
-
 ## Test 4 — Linear (Linéaire)
 
 **Objectif :** Évaluer le rendu du mode Linear et vérifier si la réduction de la distorsion améliore la présentation du keycube.
-
-**Paramètres :**
-- Angle de vue : Linear
-- Résolution : 4k
-- Format : 16:9
-- Position de la caméra : Torse
 
 **Résultat visuel :**
 
@@ -144,12 +115,6 @@ Malgré l'espace disponible pour l'interface visuelle et la réduction important
 ## Test 5 — Format 8:7
 
 **Objectif :** Évaluer le rendu du format d'enregistrement 8:7 (Carré)
-
-**Paramètres :**
-- Angle de vue : Large (automatique)
-- Résolution : 4k
-- Format : 8:7
-- Position de la caméra : Torse
 
 **Résultat visuel :**
 
@@ -179,7 +144,7 @@ Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la cr
 **Observations :**
 - Visibilité des mains et du keycube : Le cube et les mains sont visibles mais pas optimal
 - Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
-- Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individus fait des mouvement plus brusque ou court
+- Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individu fait des mouvement plus brusque ou court
 
 **Résultat à la marche**
 <img alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
@@ -213,15 +178,17 @@ Il est totalement possible d'utiliser une vidéo tournée au format 8:7 pour tra
 
 Cette section permettra de comparer les résultats des différents tests.
 
+
 | Critère | HyperView | SuperView | Wide | Linear |
-|---|---|---|---|
-| Visibilité des mains /keycube |Bonne | Bonne | Correcte | mauvaise |
-| Distorsion | Importante |  | peu | neutre |
-| Espace pour l'interface | Excellente | Excellente | Correcte | mauvaise |
+|---|---|---|---|---|
+| Visibilité des mains / keycube | Bonne | Bonne | Correcte | Mauvaise |
+| Distorsion | Importante | Modérée | Peu | Neutre |
+| Espace pour l'interface | Excellent | Excellent | Correct | Mauvais |
+
 
 **Angle de vue privilégié :**
 
-L'angle de vue à privilégier est le SuperView à cause de son excellente visibilité des mains/keycube et de l'espace disponible pour l'interface tout en ayant pas un angle trop large ou non naturel.
+L'angle de vue à privilégier est le HyperView à cause de son excellente visibilité des mains/keycube et de l'espace disponible pour l'interface. Il assure le plus de flexibilité en post-production pour assurer de conserver le keycube dans le plan.
 
 
 # Exploration des formats horizontal et vertical
@@ -241,8 +208,9 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 4. Recadrer l'image pour conserver les mains et le keycube.
 5. Évaluer les pertes visuelles causées par le recadrage.
 
+**Image originale horizontale :**
 
-**Résultat vertical :**
+**Résultat de conversion vertical :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/7d87b26b-fb6e-4240-8001-58186f703b69" />
 
@@ -267,7 +235,7 @@ Le résultat ne donne pas un rendu de qualité. Il est préférable de tourner a
 4. Adapter le cadrage.
 5. Évaluer les pertes visuelles.
 
-**Résultat vertical :**
+**Résultat de conversion vers horizontal :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/47861f45-1e12-4085-8e75-78098793b28c" />
 
@@ -286,19 +254,11 @@ Cette section présente les principaux constats des expérimentations.
 
 **Angle de vue retenu :**
 
-À compléter.
-
-**Format d'enregistrement retenu :**
-
-À compléter.
+Hyperview
 
 **Paramètres recommandés pour les prochains tournages :**
-- Résolution :
-- FPS :
-- Angle de vue :
-- Format :
-- Stabilisation :
-
-**Prochaines étapes :**
-
-À compléter.
+- Résolution : 4k
+- FPS : 24 fps
+- Angle de vue : Hyperview
+- Format : 16:9
+- Stabilisation : activé
