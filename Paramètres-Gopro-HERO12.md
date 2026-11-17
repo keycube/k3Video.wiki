@@ -65,7 +65,7 @@ Le test a permis de créer une illusion de profondeur en faisant apparaître les
 
 L'animation du masque nécessiterait de nombreux ajustements à l'aide de keyframes, ce qui représente un travail considérable pour une courte séquence.
 
-**Conclusion :**
+## Conclusion
   
 La rotoscopie manuelle est techniquement réalisable dans Kdenlive, mais elle est peu adaptée à la production rapide de vidéos POV impliquant des mouvements complexes des mains. Une solution de masquage automatisé ou un repositionnement de l'interface serait préférable.
 
