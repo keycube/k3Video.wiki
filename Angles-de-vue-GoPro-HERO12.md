@@ -219,9 +219,11 @@ Déterminer s'il est possible d'utiliser un seul enregistrement pour produire un
 
 **Image originale horizontale :**
 
+<img alt="image" src="https://github.com/user-attachments/assets/fd1ffa0b-2238-4163-a5ac-8e0bf6c0b8d9" />
+
 **Résultat de conversion vertical :**
 
-<img alt="image" src="https://github.com/user-attachments/assets/7d87b26b-fb6e-4240-8001-58186f703b69" />
+<img alt="image" src="https://github.com/user-attachments/assets/e658efbf-d489-4418-b851-80be3b6e0d53" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Correcte
