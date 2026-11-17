@@ -44,14 +44,14 @@ _**Des tests plus approfondis nous ont permis de déterminer que le mode Hypervi
 
 # Test : Rotoscopie pour améliorer la profondeur de l'interface
 
-## Objectif : Vérifier s'il est possible de placer l'interface virtuelle derrière les mains et le keycube afin de renforcer l'illusion de profondeur.
+**Objectif :** Vérifier s'il est possible de placer l'interface virtuelle derrière les mains et le keycube afin de renforcer l'illusion de profondeur.
  
 **Procédure :**
 
 - Duplication de la séquence POV sur une piste supérieure.
 
 - Application de l'effet Rotoscoping dans Kdenlive.
-
+ 
 - Création d'un masque autour des mains et du keycube.
 
 - Superposition des différentes pistes pour placer l'interface derrière les éléments détourés.
@@ -65,8 +65,8 @@ Le test a permis de créer une illusion de profondeur en faisant apparaître les
 
 L'animation du masque nécessiterait de nombreux ajustements à l'aide de keyframes, ce qui représente un travail considérable pour une courte séquence.
 
-## Conclusion
-
+**Conclusion :**
+  
 La rotoscopie manuelle est techniquement réalisable dans Kdenlive, mais elle est peu adaptée à la production rapide de vidéos POV impliquant des mouvements complexes des mains. Une solution de masquage automatisé ou un repositionnement de l'interface serait préférable.
 
 _**Il serait probablement idéal de simplement modifier l'angle de vue pour avoir le cube plus au bas de l'écran ou réduire la taille de l'interface graphique.**_
