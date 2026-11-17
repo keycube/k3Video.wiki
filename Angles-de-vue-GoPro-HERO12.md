@@ -33,9 +33,18 @@ Les paramètres suivants seront les mêmes pour chaque test, seul le mode d'enre
 
 <img alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
 
+**On peux s'attendre à ce genre de résultat :**
+<img alt="image" src="https://github.com/user-attachments/assets/9ae4d799-2a83-4e1d-88f5-2778779021d4" />
+
+
 **Il est préférable d'éviter de tenir le cube trop près du corps comme dans la photo suivante :**
 
 <img alt="image" src="https://github.com/user-attachments/assets/5b5a68bd-c0ef-4346-ad8d-06f6a5f5b01f" />
+
+**On obtient ce genre de résultat où le keycube est beaucoup moins visible:**
+
+<img alt="image" src="https://github.com/user-attachments/assets/69549870-c66e-45c0-b9de-fc01394e8856" />
+
 
 # Tests des angles de vue
 
@@ -136,38 +145,38 @@ Le format d'enregistrement 8:7 offre un entre deux très intéressant pour la cr
 
 **Objectif :** tester si les vidéos enregistrées en 8:7 peuvent être utilisés en format 16:9 et 9:16
 
-### Horizontal
+**Rendu original au format 8:7 :** 
+<img alt="image" src="https://github.com/user-attachments/assets/8eb41cf4-2a24-44ce-be95-fdad64b514e7" />
+
+### Transformation vers format horizontal
 **Paramètres timeline :**
 - Résolution : 4k (3840 x 1960 pixels)
 - framerate : 23.976 fps
+
+**Résultat :**
+<img alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Le cube et les mains sont visibles mais pas optimal
 - Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
 - Autres observations : En général on voit bien l'ensemble de l'environnement mais il arrive que le cube se retrouve hors du champ de vision lorsque l'individu fait des mouvement plus brusque ou court
 
-**Résultat à la marche**
-<img alt="image" src="https://github.com/user-attachments/assets/14880c9f-3868-4351-af27-4c8fdfd34055" />
-
-**Résultat en courant**
-<img alt="image" src="https://github.com/user-attachments/assets/1fb912ad-2709-4bcc-903d-ae6fd69aeaf9" />
-
-**Conclusion :**
+**Conclusion :** 
 Il est possible de réutiliser le format 8:7 pour créer une vidéo POV horizontale du keycube. Il reste préférable de filmer directement en horizontal si possible.
 
-### Vertical
+### Transformation vers format vertical
 **Paramètres timeline :**
 - Résolution : 9:16  (1080 x 1920 pixels)
 - framerate : 30 fps
+
+**Résultat :**
+
+<img alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
 
 **Observations :**
 - Visibilité des mains et du keycube : Le cube et les mains sont parfaitement visibles
 - Espace disponible pour l'interface virtuelle : Espace suffisant pour l'interface
 - Autres observations : Le cube est parfaitement dans le cadre. Il peut arriver qu'il sorte du cadre à gauche ou à droite lorsque que le sujet court.
-
-**Résultat :**
-
-<img alt="image" src="https://github.com/user-attachments/assets/d9579114-c3b2-4f91-8236-f40c132f6d5c" />
 
  
 **Conclusion :** 
