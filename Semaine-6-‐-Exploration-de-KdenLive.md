@@ -3,7 +3,7 @@
 
 ## 1. Objectif de la semaine
 
-L'objectif de cette semaine était d'expérimenter les possibilités du logiciel de montage open source **Kdenlive** pour créer une interface virtuelle superposée à une vidéo filmée à la première personne (POV).
+L'objectif de cette semaine était d'expérimenter les possibilités du logiciel de montage open source [Kdenlive](https://kdenlive.org/fr/) pour créer une interface virtuelle superposée à une vidéo filmée à la première personne (POV).
 
 L'idée est de simuler un écran transparent dans lequel du texte apparaît progressivement lorsque l'utilisateur appuie sur les touches du keycube.
 
@@ -19,8 +19,8 @@ Cette expérimentation constitue une première étape vers le développement d'u
 
 ---
 
-## 2. Expérimentation — Création de l'interface virtuelle
-
+## 2. Expérimentation : Création de l'interface virtuelle
+ 
 ### 2.1 Création de l'interface
 
 La première étape consistait à créer une interface visuelle pouvant être superposée à une séquence POV.
@@ -98,14 +98,12 @@ La structure actuelle du montage Kdenlive est la suivante :
 | V2 | Interface virtuelle | Arrière-plan semi-transparent et éléments graphiques |
 | V1 | Vidéo POV | Séquence originale du keycube |
 
-<img width="620" height="183" alt="Capture d’écran 2026-10-14 165432" src="https://github.com/user-attachments/assets/00ee6624-4347-46d0-937b-25903af5cd4a" />
+<img alt="Capture d’écran 2026-10-14 165432" src="https://github.com/user-attachments/assets/00ee6624-4347-46d0-937b-25903af5cd4a" />
 
 
 Cette organisation permet de travailler indépendamment sur les différents éléments de l'interface.
 
 Elle facilite également les modifications visuelles et constitue une première base pour la création d'un éventuel gabarit réutilisable.
-
----
 
 ## 4. Difficultés rencontrées
 
@@ -117,24 +115,23 @@ Lors des premiers essais, le masque appliqué au Title Clip cachait non seulemen
 
 ### 4.2 Animation manuelle trop longue
 
-<img width="618" height="208" alt="Capture d’écran 2026-10-14 165554" src="https://github.com/user-attachments/assets/497ac6fc-17e1-4ff8-9ddc-19306fdfac2a" />
+<img alt="Capture d’écran 2026-10-14 165554" src="https://github.com/user-attachments/assets/497ac6fc-17e1-4ff8-9ddc-19306fdfac2a" />
 
-La principale difficulté rencontrée concerne le temps nécessaire pour réaliser l'effet de saisie.
+- La principale difficulté rencontrée concerne le temps nécessaire pour réaliser l'effet de saisie.
 
-Chaque caractère nécessite un ajustement du masque ainsi qu'un repositionnement du curseur.
+- Chaque caractère nécessite un ajustement du masque ainsi qu'un repositionnement du curseur.
 
-Même pour une phrase relativement courte, cette méthode demande un nombre important d'images clés.
+- Même pour une phrase relativement courte, cette méthode demande un nombre important d'images clés.
 
-La synchronisation avec les frappes du keycube augmente également le temps nécessaire au montage.
+- La synchronisation avec les frappes du keycube augmente également le temps nécessaire au montage.
 
 **Constat :** bien que cette méthode fonctionne, elle demeure peu efficace pour produire régulièrement des vidéos contenant de longues séquences de texte.
 
 Une solution plus automatisée devra être explorée afin de faciliter la reproduction de cet effet.
 
----
 
 ## 5. Résultats obtenus
-<img width="615" height="343" alt="Capture d’écran 2026-10-14 165610" src="https://github.com/user-attachments/assets/d1bb4f89-ab51-4395-a7f1-a1e6e8c015b1" />
+<img alt="Capture d’écran 2026-10-14 165610" src="https://github.com/user-attachments/assets/d1bb4f89-ab51-4395-a7f1-a1e6e8c015b1" />
 
 L'expérimentation a permis de créer une première interface virtuelle fonctionnelle avec Kdenlive.
 
@@ -153,19 +150,17 @@ Cependant, l'apparence visuelle de l'interface demeure expérimentale et devra �
 
 La méthode actuelle nécessite également trop d'interventions manuelles pour constituer un pipeline réellement efficace et reproductible.
 
----
-
 ## 6. Pistes d'amélioration et prochaines expérimentations
 
 ### Automatisation de l'effet de saisie
 
-Rechercher une méthode permettant de générer automatiquement l'apparition progressive du texte et le déplacement du curseur, sans devoir créer manuellement un grand nombre d'images clés.
+- Rechercher une méthode permettant de générer automatiquement l'apparition progressive du texte et le déplacement du curseur, sans devoir créer manuellement un grand nombre d'images clés.
 
-L'utilisation d'une page web avec HTML, CSS et JavaScript pourrait notamment être envisagée.
+- L'utilisation d'une page web avec HTML, CSS et JavaScript pourrait notamment être envisagée.
 
 ### Exploration de Blender
 
-Il pourrait être intéressant de tenter de reproduire l'interface dans **Blender**, qui offre davantage de possibilités en matière d'animation, de composition et de suivi de mouvement.
+Il pourrait être intéressant de tenter de reproduire l'interface dans [Blender](https://www.blender.org/), qui offre davantage de possibilités en matière d'animation, de composition et de suivi de mouvement.
 
 Cette approche pourrait notamment permettre de mieux intégrer l'interface dans l'environnement POV lorsque la caméra se déplace.
 
@@ -175,7 +170,6 @@ L'apparence de l'interface pourrait être retravaillée afin d'obtenir un rendu 
 
 L'objectif serait de conserver une bonne lisibilité du texte tout en donnant l'impression que l'interface fait partie de l'environnement filmé.
 
----
 
 ## 7. Bilan de la semaine
 
