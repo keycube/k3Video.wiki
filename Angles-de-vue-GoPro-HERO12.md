@@ -181,7 +181,7 @@ Cette section permettra de comparer les résultats des différents tests.
 
 | Critère | HyperView | SuperView | Wide | Linear |
 |---|---|---|---|---|
-| Visibilité des mains / keycube | Bonne | Bonne | Correcte | Mauvaise |
+| Visibilité des mains / keycube | Excellente | Bonne | Correcte | Mauvaise |
 | Distorsion | Importante | Modérée | Peu | Neutre |
 | Espace pour l'interface | Excellent | Excellent | Correct | Mauvais |
 
