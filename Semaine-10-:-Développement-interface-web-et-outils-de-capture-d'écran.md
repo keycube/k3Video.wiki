@@ -32,6 +32,22 @@ Cette première itération permet de :
 - Augmenter la taille du texte
 - Ajouter différents modes pour vidéo verticale et horizontale.
 
+## Deuxième itération de l'interface
+
+### Modifications apportées
+- Changement de la police 
+- Option de grossir la taille de police
+- Format d'affichage vertical et horizontal pour faciliter la création des deux types de vidéos
+
+**Vertical**
+<img alt="image" src="https://github.com/user-attachments/assets/820546ea-3df0-45c2-a8a1-f9b10b7d4ec6" />
+
+**Horizontal**
+<img alt="image" src="https://github.com/user-attachments/assets/ca749d42-e2ff-4354-b138-0be5959154aa" />
+
+### Problèmes rencontrés
+
+
 
 
 
