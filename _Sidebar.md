@@ -16,4 +16,5 @@
 - [[Semaine 7 : Exploration des logiciels OpenShot et Shotcut]]
 - [[Semaine 8 : Retrait du fond de couleur d'une image]]
 - [[Semaine 9 : Suivi du projet]]
+- [[Semaine 10 : Développement interface web et outils de capture d'écran]]
 
