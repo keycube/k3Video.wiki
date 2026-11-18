@@ -1,5 +1,5 @@
 
-# Semaine 6 — Création d'une interface virtuelle en POV avec Kdenlive
+# Semaine 6 : Création d'une interface virtuelle en POV avec Kdenlive
 
 ## 1. Objectif de la semaine
 
