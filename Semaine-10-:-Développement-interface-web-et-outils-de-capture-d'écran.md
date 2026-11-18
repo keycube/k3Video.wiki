@@ -17,7 +17,17 @@
 - **Mode plein écran** : pour enregistrer l'interface sans les boutons de configuration.
 
 ## Première itération de l'interface
-<img alt="image" src="https://github.com/user-attachments/assets/3c558b39-44c4-4112-8af2-70162a97af53" />
+<img alt="image" src="https://github.com/user-attachments/assets/a6581104-64f3-476b-8160-9abf851cfc25" />
+
+**Mode capture**
+<img alt="image" src="https://github.com/user-attachments/assets/76d4472c-294f-426e-a9e6-09ed9c411ea0" />
+
+### Observations
+Cette première itération permet de : 
+- Choisir le texte qu'on veut afficher.
+- Chosir entre un fond vert ou bleu pour faciliter le Chroma Key.
+- Choisir la vitesse de frappe.
+
 
 
 
