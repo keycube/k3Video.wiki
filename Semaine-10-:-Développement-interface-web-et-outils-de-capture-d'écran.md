@@ -59,10 +59,23 @@ Cette première itération permet de :
 <img alt="image" src="https://github.com/user-attachments/assets/d6120480-f0df-4dcf-9e0f-7bbe011eab5c" />
 
 ### À corriger
-- 
+- **Alignement du texte :** corriger le positionnement des lignes lorsque la taille de la police augmente, particulièrement en format vertical.
+- **Taille maximale du texte :** permettre d'augmenter davantage la taille du texte en format horizontal (4K).
+- **Positionnement du curseur :** s'assurer que le curseur reste correctement aligné avec le texte lorsque sa taille change.
+- **Prévisualisation :** s'assurer que la taille et la position du texte restent proportionnelles entre la prévisualisation et le mode capture.
 
--  
+# Objectif 2 : Déterminer l'outil d'enregistrement d'écran
 
+L'interface web doit être enregistrée afin de pouvoir importer l'animation de texte dans un logiciel de montage vidéo.
+
+[OBS Studio](https://obsproject.com/) est envisagé comme outil d'enregistrement puisqu'il est open source et permet de configurer la résolution des captures.  
+
+### Tests à effectuer
+
+- Configurer OBS pour enregistrer l'interface en format vertical (1080 × 1920).
+- Configurer OBS pour enregistrer l'interface en format horizontal (3840 × 2160).
+- Vérifier la qualité du texte dans les enregistrements.
+- Importer les captures dans Kdenlive ou Shotcut et tester l'incrustation avec un effet Chroma Key.
 
 
 
