@@ -51,7 +51,7 @@ Le filtre **Text: Typewriter** constitue un avantage important par rapport à Kd
 Le suivi de mouvement (*Motion Tracker*) semble toutefois peu adapté à notre vidéo POV, puisque les mouvements importants de la caméra font rapidement disparaître les points de référence. Un léger effet de flottement a donc été expérimenté à l'aide d'images clés, mais cette méthode nécessite des ajustements manuels.
 
 **Conclusion :**
-<img width="2559" height="1273" alt="Capture d’écran 2026-10-15 133047" src="https://github.com/user-attachments/assets/98d02d0b-40a1-421c-ad2c-28f9b3a90d52" />
+<img alt="Capture d’écran 2026-10-15 133047" src="https://github.com/user-attachments/assets/98d02d0b-40a1-421c-ad2c-28f9b3a90d52" />
 
 
 Shotcut s'est révélé plus adapté qu'OpenShot pour la création de notre interface virtuelle. Ses outils permettent de reproduire les principales fonctionnalités développées avec Kdenlive, tout en simplifiant considérablement l'animation du texte.
