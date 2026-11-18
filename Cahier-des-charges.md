@@ -62,7 +62,7 @@ Les fonctionnalités suivantes pourront être explorées si les objectifs princi
 
 ## 7. Utilisateurs visés
 
-Les résultats du projet sont principalement destinés à l'équipe du keycube (professeur, étudiandts futurs etc.) qui pourront utiliser les vidéos produites pour présenter le dispositif et illustrer ses possibilités.
+Les résultats du projet sont principalement destinés à l'équipe du keycube (professeur, étudiants futurs etc.) qui pourront utiliser les vidéos produites pour présenter le dispositif et illustrer ses possibilités.
 
 La documentation technique pourra également servir de référence pour reproduire ou améliorer les effets visuels développés lors du stage.
 
