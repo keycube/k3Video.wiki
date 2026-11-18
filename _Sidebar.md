@@ -13,6 +13,6 @@
 
 ### Suivi hebdomadaire
 - [[Semaine 6 : Exploration de KdenLive]]
-- [[Semaine 7 : Exploration des logiciels]]
+- [[Semaine 7 : Exploration des logiciels OpenShot et Shotcut]]
 - [[Semaine 8 : Retrait du fond de couleur d'une image]]
 
