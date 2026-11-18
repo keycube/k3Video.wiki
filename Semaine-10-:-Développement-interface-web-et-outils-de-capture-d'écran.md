@@ -28,6 +28,10 @@ Cette première itération permet de :
 - Chosir entre un fond vert ou bleu pour faciliter le Chroma Key.
 - Choisir la vitesse de frappe.
 
+À améliorer : 
+- Augmenter la taille du texte
+- Ajouter différents modes pour vidéo verticale et horizontale.
+
 
 
 
