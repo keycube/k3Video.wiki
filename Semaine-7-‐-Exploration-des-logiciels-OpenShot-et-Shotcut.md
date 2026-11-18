@@ -1,11 +1,11 @@
 # Objectifs
 Le but cette semaine est de comparer les logiciels [OpenShot](https://www.openshot.org/) et [Shotcut](https://www.shotcut.org/) à [Kdenlive](https://kdenlive.org/). On va tenter de reproduire une interface graphique avec l'apparition de texte sur l'interface comme on a créé dans Kdenlive la semaine dernière.
 
-# Test 1 — Évaluation des possibilités d'OpenShot
+# Test 1 : Évaluation des possibilités d'OpenShot
 
 **Objectif :** Vérifier si OpenShot permet de reproduire l'interface virtuelle développée précédemment avec Kdenlive.
 
-**Procédure :**
+**Procédure :** 
 
 - Installation et découverte de l'interface d'OpenShot.
 - Importation de la séquence vidéo POV.
@@ -18,10 +18,10 @@ Le but cette semaine est de comparer les logiciels [OpenShot](https://www.opensh
 [L'éditeur de titres d'OpenShot](https://www.openshot.org/static/files/user-guide/titles.html) offre plusieurs modèles prédéfinis, mais leur personnalisation semble relativement limitée. La création d'un simple rectangle sans éléments graphiques supplémentaires s'est avérée plus complexe que dans Kdenlive.
 
 Le seul moyen de créé un rectangle semi-transparent est en utilisant le menu Texte. Par contre le seule texte permettant de faire un rectangle garde un contour de texte impossible à retirer. 
-<img width="1050" height="614" alt="openshot" src="https://github.com/user-attachments/assets/473d7e1d-5b45-4006-b41e-5dd777a8a81e" />
-<img width="1278" height="677" alt="openshiot2" src="https://github.com/user-attachments/assets/9f561692-0f26-4b03-ba60-03c3f6d76bee" />
+<img alt="openshot" src="https://github.com/user-attachments/assets/473d7e1d-5b45-4006-b41e-5dd777a8a81e" />
+<img alt="openshiot2" src="https://github.com/user-attachments/assets/9f561692-0f26-4b03-ba60-03c3f6d76bee" />
 
-Une solution utilisant un fichier SVG externe a également été envisagée, sans résultat fonctionnel lors de cet essai. Le fichier SVG ne pouvait être importé dans le logiciel.
+Une solution utilisant **un fichier SVG** externe a également été envisagée, sans résultat fonctionnel lors de cet essai. Le fichier SVG ne pouvait être importé dans le logiciel.
 
 **Conclusion :**
 
@@ -29,12 +29,12 @@ Une solution utilisant un fichier SVG externe a également été envisagée, san
 
 Le test a donc été interrompu afin de privilégier des solutions plus adaptées.
 
-# Test 2 — Évaluation des possibilités de Shotcut
+# Test 2 : Évaluation des possibilités de Shotcut
 
 **Objectif :** Vérifier si Shotcut permet de reproduire l'interface virtuelle créée précédemment avec Kdenlive.
 
 **Procédure :**
-
+ 
 - Installation et découverte de [Shotcut](https://www.shotcut.org/).
 - Importation de la vidéo POV.
 - Création d'un rectangle semi-transparent à l'aide d'un clip de couleur et des filtres de recadrage et d'opacité.
@@ -46,7 +46,7 @@ Le test a donc été interrompu afin de privilégier des solutions plus adaptée
 
 Shotcut permet de créer une interface virtuelle relativement facilement grâce à ses filtres de couleur, de recadrage et de transparence.
 
-Le filtre *Text: Typewriter* constitue un avantage important par rapport à Kdenlive. Il permet d'animer automatiquement l'apparition des caractères, de modifier la vitesse de frappe et d'ajouter un curseur clignotant, sans devoir créer manuellement plusieurs images clés.
+Le filtre **Text: Typewriter** constitue un avantage important par rapport à Kdenlive. Il permet d'animer automatiquement l'apparition des caractères, de modifier la vitesse de frappe et d'ajouter un curseur clignotant, sans devoir créer manuellement plusieurs images clés.
 
 Le suivi de mouvement (*Motion Tracker*) semble toutefois peu adapté à notre vidéo POV, puisque les mouvements importants de la caméra font rapidement disparaître les points de référence. Un léger effet de flottement a donc été expérimenté à l'aide d'images clés, mais cette méthode nécessite des ajustements manuels.
 
@@ -58,9 +58,9 @@ Shotcut s'est révélé plus adapté qu'OpenShot pour la création de notre inte
 
 Cependant, l'intégration de l'interface aux mouvements de caméra demeure plus complexe. **Shotcut représente donc une alternative intéressante à Kdenlive**, particulièrement pour la création rapide d'animations de texte.
 
-# Comparaison des logiciels — [Kdenlive](https://kdenlive.org/), [OpenShot](https://www.openshot.org/) et [Shotcut](https://www.shotcut.org/)
+# Comparaison des logiciels : [Kdenlive](https://kdenlive.org/), [OpenShot](https://www.openshot.org/) et [Shotcut](https://www.shotcut.org/)
 
-| Critère | Kdenlive | OpenShot | Shotcut |
+| Critère | Kdenlive | OpenShot | Shotcut | 
 |---|---|---|---|
 | Création de l'interface | Facile | Difficile | Facile |
 | Rectangle semi-transparent | Oui | Limité | Oui |
