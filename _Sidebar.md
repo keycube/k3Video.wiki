@@ -5,7 +5,7 @@
 
 ### Documentation du projet
 - [[Cahier des charges]]
-- [[Calendrier de réalisation — Projet keycube]]
+- [[Calendrier de réalisation - Projet keycube Vidéo]]
 
 ### Expérimentations
 - [[Paramètres Gopro HERO12]]
