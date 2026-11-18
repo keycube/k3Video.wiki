@@ -47,6 +47,13 @@ Cette première itération permet de :
 
 ### Problèmes rencontrés
 
+- Mauvais alignement des mots en mode vertical
+<img alt="image" src="https://github.com/user-attachments/assets/d3614a27-dc2f-4ae7-90ef-63156d144508" />
+
+- Taille du texte insuffisant en mode horizontal
+<img alt="image" src="https://github.com/user-attachments/assets/d6120480-f0df-4dcf-9e0f-7bbe011eab5c" />
+
+
 
 
 
