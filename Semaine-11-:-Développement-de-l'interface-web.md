@@ -18,6 +18,24 @@ Comparamment à la semaine dernière où j'ai utilisé _**chat GPT**_, je vais u
 
 ## Étape 1 : Créer une interface permettant d'entrer du texte et l'afficher. 
 
+**L'interface affiche bien le texte avec l'effet "Typewriter" désiré (Les caractères apparaissent un à un).**
 <img width="890" height="639" alt="image" src="https://github.com/user-attachments/assets/1f5990a8-8eae-4b56-a2b0-2ea0244b0452" />
+
+## Étape 2 : Enregistrement de l'écran
+
+**Deux méthodes d'enregistrement d'écrans ont été considérés**
+
+### navigator.mediaDevices.getDisplayMedia()
+- Enregistre la page web en entier.
+- Demande de permission avant chaque enregistrement.
+
+**On ne peut donc pas enregistrer un endroit précis de la page web, ce qui est essentiel pour faciliter le pipeline de procuction des vidéos POV.**
+
+### canvas.captureStream(frameRate)
+
+- Permet d'enregistrer un canva précis
+- Vidéo retournée au format .webm ou .mp4
+
+**Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zone précise où le texte est affiché.**
 
 
