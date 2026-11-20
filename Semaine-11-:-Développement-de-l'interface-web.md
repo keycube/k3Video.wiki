@@ -38,7 +38,7 @@ On ne peut donc pas enregistrer un endroit précis de la page web, ce qui est es
 
 Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zone précise où le texte est affiché.
 
-#### Résultat
+#### Résultat : l'enregistrement du canva d'affichage de texte fonctionne
 
 - La output box est maintenant un canva pour pouvoir l'enregistrer.
 - On doit cocher l'option "record video" et ensuite cliquer sur "Type it" pour enregistrer la output box.
@@ -47,7 +47,7 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 <img alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
 <img alt="image" src="https://github.com/user-attachments/assets/a1557583-4eb9-4ca6-a856-f02df05ff995" />
 
-**L'enregistrement du canva d'affichage de texte fonctionne**
+### Étape 3 : 
 
 
 
