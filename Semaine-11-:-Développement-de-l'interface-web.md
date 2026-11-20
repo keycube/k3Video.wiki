@@ -38,4 +38,9 @@ Comparamment à la semaine dernière où j'ai utilisé _**chat GPT**_, je vais u
 
 **Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zone précise où le texte est affiché.**
 
+#### Résultat
+<img width="954" height="958" alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
+
+
+
 
