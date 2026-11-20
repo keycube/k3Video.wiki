@@ -19,7 +19,7 @@ Comparamment à la semaine dernière où j'ai utilisé _**chat GPT**_, je vais u
 ## Étape 1 : Créer une interface permettant d'entrer du texte et l'afficher. 
 
 **L'interface affiche bien le texte avec l'effet "Typewriter" désiré (Les caractères apparaissent un à un).**
-<img width="890" height="639" alt="image" src="https://github.com/user-attachments/assets/1f5990a8-8eae-4b56-a2b0-2ea0244b0452" />
+<img alt="image" src="https://github.com/user-attachments/assets/1f5990a8-8eae-4b56-a2b0-2ea0244b0452" />
 
 ## Étape 2 : Enregistrement de l'écran
 
@@ -29,17 +29,21 @@ Comparamment à la semaine dernière où j'ai utilisé _**chat GPT**_, je vais u
 - Enregistre la page web en entier.
 - Demande de permission avant chaque enregistrement.
 
-**On ne peut donc pas enregistrer un endroit précis de la page web, ce qui est essentiel pour faciliter le pipeline de procuction des vidéos POV.**
+On ne peut donc pas enregistrer un endroit précis de la page web, ce qui est essentiel pour faciliter le pipeline de procuction des vidéos POV.
 
 ### canvas.captureStream(frameRate)
 
 - Permet d'enregistrer un canva précis
 - Vidéo retournée au format .webm ou .mp4
 
-**Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zone précise où le texte est affiché.**
+Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zone précise où le texte est affiché.
 
 #### Résultat
-<img width="954" height="958" alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
+
+- La output box est maintenant un canva pour pouvoir l'enregistrer
+- On doit cocher l'option "record video" et ensuite cliquer sur "Type it" pour enregistrer la output box.
+- un délais de 3 secondes est ajouté avant l'écriture de la première lettre pour s'assurer que l'enregistrement commence avec seulement le curseur et offrir de la souplesse au montage.
+<img alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
 
 
 
