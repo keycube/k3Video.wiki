@@ -47,7 +47,18 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 <img alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
 <img alt="image" src="https://github.com/user-attachments/assets/a1557583-4eb9-4ca6-a856-f02df05ff995" />
 
-### Étape 3 : 
+## Étape 3 : Développer deux écrans d'affichage de texte pour les deux format vidéos (Vertical et horizontal)
+
+- Nous avons maintenant deux options de résolution : 1920 x 1080 **(horizontal)** et 1080 x 1920 **(vertical)**
+
+### Horizontal
+<img alt="image" src="https://github.com/user-attachments/assets/c2ec4412-563a-49d9-92da-d6cee6c65dd0" />
+
+### Vertical
+<img alt="image" src="https://github.com/user-attachments/assets/ff8f0e9e-99c4-4f46-a3e4-aad83734ee2e" />
+
+
+
 
 
 
