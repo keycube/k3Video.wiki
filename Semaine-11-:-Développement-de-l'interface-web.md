@@ -43,11 +43,16 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 - La output box est maintenant un canva pour pouvoir l'enregistrer.
 - On doit cocher l'option "record video" et ensuite cliquer sur "Type it" pour enregistrer la output box.
 - un délais de 3 secondes est ajouté avant l'écriture de la première lettre pour s'assurer que l'enregistrement commence avec seulement le curseur et offrir de la souplesse au montage.
-- Une section pour télécharger la vidéo apparaît une fois la vidéo enregistrée
 
 <img alt="image" src="https://github.com/user-attachments/assets/afe164c2-151d-44e7-924b-72e81573d063" />
-<img alt="image" src="https://github.com/user-attachments/assets/a1557583-4eb9-4ca6-a856-f02df05ff995" />
+
+#### Une section pour télécharger la vidéo apparaît une fois la vidéo enregistrée
+
 <img alt="image" src="https://github.com/user-attachments/assets/92956aec-ec55-423b-ab6e-696fb535b24e" />
+
+#### La vidéo est téléchargée correctement en mp4 sur mon ordinateur
+
+<img alt="image" src="https://github.com/user-attachments/assets/a1557583-4eb9-4ca6-a856-f02df05ff995" />
 
 
 ## Étape 3 : Développer deux écrans d'affichage de texte pour les deux format vidéos (Vertical et horizontal)
