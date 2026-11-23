@@ -82,6 +82,10 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 
 <img alt="image" src="https://github.com/user-attachments/assets/39385979-9c97-4c41-9e31-251103843855" />
 
+## Options supplémentaires
+
+- La lecture d'un fichier Json provenant du keycube permettant d'avoir le texte exact tappé sur le cube ainsi que son rythme exact tappé par l'utilisateur. Cela permettarait d'avoir une concordance parfaite entre la vidéo et le texte apparaissant dans la vidéo POV.
+
 
 
 
