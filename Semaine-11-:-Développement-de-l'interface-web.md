@@ -65,11 +65,17 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 ### Vertical
 <img alt="image" src="https://github.com/user-attachments/assets/ff8f0e9e-99c4-4f46-a3e4-aad83734ee2e" />
 
-## Étape 4 : Changer la police de l'interface et du output box.
+## Étape 4 : Changer la police de l'interface et options de couleur du texte en output.
 
 - La police à maintenant un aspect plus moderne/fun pour concorder avec l'image de marque de keycube.
 - La police utilisée est Inter Tight (police gratuite sur [Google Fonts](https://fonts.google.com/))
+
 <img alt="image" src="https://github.com/user-attachments/assets/625f4350-b655-414d-9ed8-ff6571cc8896" />
+
+- On peux maintenant **choisir la couleur du texte** qui sera affiché sur le fond vert pour offrir une plus grande flexibilité de création aux utilisateurs.
+
+<img alt="image" src="https://github.com/user-attachments/assets/844b8a5d-ba65-4838-a1b2-757e9579c2f9" />
+
 
 
 
