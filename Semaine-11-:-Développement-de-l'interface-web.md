@@ -76,6 +76,13 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 
 <img alt="image" src="https://github.com/user-attachments/assets/844b8a5d-ba65-4838-a1b2-757e9579c2f9" />
 
+## Étape 5 : Couleur de fond bleu.
+
+- Il était important d'jouter une autre option de couleur de fond. Cela permet aux utilisateurs de facilement retirer leur fond peu importe la couleur du texte.
+
+<img alt="image" src="https://github.com/user-attachments/assets/39385979-9c97-4c41-9e31-251103843855" />
+
+
 
 
 
