@@ -86,7 +86,7 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 
 - La lecture d'un fichier Json provenant du keycube permettant d'avoir le texte exact tappé sur le cube ainsi que son rythme exact tappé par l'utilisateur. Cela permettarait d'avoir une concordance parfaite entre la vidéo et le texte apparaissant dans la vidéo POV.
 
-## étape 6 : Tester dans le logiciel de montage Shotcut
+## Étape 6 : Tester dans le logiciel de montage Shotcut
 
 Procédure : 
 
@@ -125,6 +125,12 @@ Procédure :
 
 ### Recommandations
  Il est recommander d'utiliser le fond bleu lorqu'on veux avoir un texte de couleur blanc. Peut-être qu'on obtiendrait un meilleur résultat avec le fond pour untexte d'une couleur différente.
+
+## Étape 7 : Ajouter l'option varier la taille du texte
+
+<img alt="image" src="https://github.com/user-attachments/assets/ee0a3c5c-eb53-4be6-b4bc-2fad2cc78669" />
+
+Nous pouvons désor
 
 
 
