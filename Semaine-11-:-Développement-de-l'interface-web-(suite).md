@@ -116,9 +116,11 @@ Procédure :
 - Les lettres ne semblent perdre aucun détails comparativement au test avec le fond vert.
 
 **Avec fond vert**
+
 <img alt="image" src="https://github.com/user-attachments/assets/d35fd6c2-98e0-42f3-a64e-b25ee77fd5ba" />
 
 **Avec fond bleu**
+
 <img alt="image" src="https://github.com/user-attachments/assets/e8c74782-607c-44a0-9d29-8d7bece0c01f" />
 
 ### Recommandations
