@@ -129,8 +129,11 @@ Procédure :
 ## Étape 7 : Ajouter l'option varier la taille du texte
 
 - Nous pouvons maintetant ajuster la taille du texte en fonction des préférences de l'utilisateur.
+- Permet de voir directement quel sera le résulat visuel final dans le format choisi.
 
 <img alt="image" src="https://github.com/user-attachments/assets/ee0a3c5c-eb53-4be6-b4bc-2fad2cc78669" />
+<img alt="image" src="https://github.com/user-attachments/assets/28e62387-253a-43f6-9904-cfd31190e0ce" />
+
 
 
 
