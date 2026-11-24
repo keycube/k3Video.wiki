@@ -112,7 +112,7 @@ Procédure :
 <img alt="image" src="https://github.com/user-attachments/assets/4f468760-e3f6-41b9-9cdc-2864fe5b48a2" />
 
 ### Observations
-- Le fonbd bleu est bien retiré
+- Le fond bleu est bien retiré
 - Les lettres ne semblent perdre aucun détails comparativement au test avec le fond vert.
 
 **Avec fond vert**
