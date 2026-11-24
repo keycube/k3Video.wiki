@@ -121,6 +121,9 @@ Procédure :
 **Avec fond bleu**
 <img alt="image" src="https://github.com/user-attachments/assets/e8c74782-607c-44a0-9d29-8d7bece0c01f" />
 
+### Recommandations
+ Il est recommander d'utiliser le fond bleu lorqu'on veux avoir un texte de couleur blanc. Peut-être qu'on obtiendrait un meilleur résultat avec le fond pour untexte d'une couleur différente.
+
 
 
 
