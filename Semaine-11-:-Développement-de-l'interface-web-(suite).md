@@ -86,6 +86,48 @@ Nous utiliserons cette méthode puisqu'elle nous permettera d'enregistrer la zon
 
 - La lecture d'un fichier Json provenant du keycube permettant d'avoir le texte exact tappé sur le cube ainsi que son rythme exact tappé par l'utilisateur. Cela permettarait d'avoir une concordance parfaite entre la vidéo et le texte apparaissant dans la vidéo POV.
 
+## étape 6 : Tester dans le logiciel de montage Shotcut
+
+Procédure : 
+
+- Enregistrer une vidéo sur l'interface web.
+- Importer la vidéo dans Shotcut.
+- Retirer le fond vert et s'assurer que seul le texte reste visible.
+
+### Test 1 : Horizontal avec fond vert
+<img alt="image" src="https://github.com/user-attachments/assets/1941636c-ea7e-4fe3-a14e-698698b7ca54" />
+
+#### Observations 
+- Le fond vert est bien retiré
+- Les lettres perdent un peu leurs détails en retirant le fond vert (bien observable sur le "W").
+
+**Avant**
+<img alt="image" src="https://github.com/user-attachments/assets/f5faecdc-31e2-4712-8106-52bbea9f0509" />
+
+**Après**
+<img alt="image" src="https://github.com/user-attachments/assets/8046525b-010d-4ef9-8d27-6e1535b45b9b" />
+
+### Test 2  : Horizontal avec fond bleu
+
+<img alt="image" src="https://github.com/user-attachments/assets/4f468760-e3f6-41b9-9cdc-2864fe5b48a2" />
+
+### Observations
+- Le fonbd bleu est bien retiré
+- Les lettres ne semblent perdre aucun détails comparativement au test avec le fond vert.
+
+**Avec fond vert**
+<img alt="image" src="https://github.com/user-attachments/assets/d35fd6c2-98e0-42f3-a64e-b25ee77fd5ba" />
+
+**Avec fond bleu**
+<img alt="image" src="https://github.com/user-attachments/assets/e8c74782-607c-44a0-9d29-8d7bece0c01f" />
+
+
+
+
+
+
+
+
 
 
 
