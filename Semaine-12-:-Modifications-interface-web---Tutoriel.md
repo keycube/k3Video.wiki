@@ -24,6 +24,14 @@ Cette semaine nous allons apporter certaines modifications à l'interface web po
 <img alt="image" src="https://github.com/user-attachments/assets/a673b22c-1775-42b8-bc80-d1d7b63f12dc" />
 <img alt="image" src="https://github.com/user-attachments/assets/829cad91-6529-44f6-af8e-03afdadada84" />
 
+## Choix de différent curseurs
+- Ajout de différents styles de curseurs dans la boìte de sortie du texte.
+- Permet plus de flexibilité pour les utilisateurs.
+- Ajout du curseur "keycube" qui a la forme du keycube.
+<img alt="image" src="https://github.com/user-attachments/assets/c1bc1ce1-1b72-4b9e-9028-05db7a250b04" />
+<img alt="image" src="https://github.com/user-attachments/assets/a0909da0-7a41-4d42-b0b8-d0b8529471f1" />
+
+
 
 
 
