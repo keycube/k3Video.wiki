@@ -36,6 +36,19 @@ Cette semaine nous allons apporter certaines modifications à l'interface web po
 - Fonctionne lorsque l'option "Record video" est sélectionnée
 <img width="477" height="50" alt="image" src="https://github.com/user-attachments/assets/b69ae1cc-6b7a-416d-bd07-91dfeb874917" />
 
+## Options de choix de font
+- Nous pouvons maintenant choisir entre plusieurs fonts pour permettre plus de créativité aux utilisateurs
+  - Inter Tight: Par défaut
+  - Archivo Black: very heavy and chunky
+  - Poppins: round and friendly
+  - Bricolage Grotesque: modern, with character
+  - Space Grotesk: techy
+  - Courier Prime: the classic typewriter look
+  - Press Start 2P: retro pixel or video game
+  - Pacifico: handwritten and fun
+<img alt="image" src="https://github.com/user-attachments/assets/53b303bd-aacf-4039-ae41-692e1f15d7ab" />
+
+
 
 
 
