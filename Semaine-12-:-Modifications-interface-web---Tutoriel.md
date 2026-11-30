@@ -18,5 +18,13 @@ Cette semaine nous allons apporter certaines modifications à l'interface web po
 - On conserve le menu "Green Screen / Blue Screen" comme raccourci.
 <img alt="image" src="https://github.com/user-attachments/assets/84d87bd5-9ee5-4bef-ab54-6f22d1d3995b" />
 
+## Améliorer la visibilité de l'option d'enregistrement
+- L'option d'enregistrement est maintenant beaucoup plus visible.
+- L'ensemble de la boîte change de couleur lorsque l'option est sélectionné.
+<img alt="image" src="https://github.com/user-attachments/assets/a673b22c-1775-42b8-bc80-d1d7b63f12dc" />
+<img alt="image" src="https://github.com/user-attachments/assets/829cad91-6529-44f6-af8e-03afdadada84" />
+
+
+
 
 
