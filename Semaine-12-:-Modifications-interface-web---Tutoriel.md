@@ -31,6 +31,12 @@ Cette semaine nous allons apporter certaines modifications à l'interface web po
 <img alt="image" src="https://github.com/user-attachments/assets/c1bc1ce1-1b72-4b9e-9028-05db7a250b04" />
 <img alt="image" src="https://github.com/user-attachments/assets/a0909da0-7a41-4d42-b0b8-d0b8529471f1" />
 
+## Délais temps avant écriture du texte et fin de l'enregistrement. (option "Record video") 
+- Les utilisateurs peuvent maintenant choisir la durée de temps avant l'écriture du texte ainsi que le temps pendant lequel la vidéo continue d'enregistrer une que fois l'écriture du texte est terminée.
+- Fonctionne lorsque l'option "Record video" est sélectionnée
+<img width="477" height="50" alt="image" src="https://github.com/user-attachments/assets/b69ae1cc-6b7a-416d-bd07-91dfeb874917" />
+
+
 
 
 
