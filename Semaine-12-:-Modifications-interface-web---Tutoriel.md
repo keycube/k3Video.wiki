@@ -9,3 +9,14 @@ Cette semaine nous allons apporter certaines modifications à l'interface web po
 <img alt="image" src="https://github.com/user-attachments/assets/5f22ba0e-a287-43b4-abcd-f3e72d8f3958" />
 <img alt="image" src="https://github.com/user-attachments/assets/12918a2a-b7dd-46ff-bd36-d0608c438f33" />
 
+## Le même principe à été implémenté pour la vitesse d'écriture du texte
+<img alt="image" src="https://github.com/user-attachments/assets/16ed0093-f9d5-4e29-b09e-c74e5d5c405d" />
+
+## Choix de couleur du fond d'écran
+- On peux maintenant choisir n'importe couleur de fond d'écran.
+- Fonctionne de la même manière que le choix de couleur du texte.
+- On conserve le menu "Green Screen / Blue Screen" comme raccourci.
+<img alt="image" src="https://github.com/user-attachments/assets/84d87bd5-9ee5-4bef-ab54-6f22d1d3995b" />
+
+
+
