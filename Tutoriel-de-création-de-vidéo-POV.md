@@ -237,6 +237,26 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 <img alt="16" src="https://github.com/user-attachments/assets/8a3d05c3-7db5-4bd5-b181-905968a8b251" />
 
 ## Ajouter l'écran de l'interface
+1. File -> Open other
+<img alt="17" src="https://github.com/user-attachments/assets/7675fc48-b3da-4e8d-8fe1-eee340435ddd" />
+
+2. Color
+<img alt="18" src="https://github.com/user-attachments/assets/86927092-45ed-4c4a-b9ec-dab034bde324" />
+
+3. Sélectionner la couleur d'interface désirée
+<img alt="19" src="https://github.com/user-attachments/assets/b3f16daf-c199-4ff3-a876-fbbfeeb4349e" />
+
+4. "Add to timeline" ajoutera automatiquement le fond de couleur à la timeline
+<img alt="20" src="https://github.com/user-attachments/assets/44ce2924-5d9a-4a6b-9ab7-f21f28bb4bb1" />
+
+5. S'assurer que le fond de couleur est au dessus de la vidéo POV et en dessous du texte
+
+├── V3(Texte de l'interface)
+├── V2(fond de couleur)
+├── V1(vidéo POV)
+
+<img alt="21" src="https://github.com/user-attachments/assets/5abd82ea-1f36-46ba-aa24-8b6eeee369ee" />
+
 
 ## Ajuster la taille et la position de l'interface
 
@@ -246,8 +266,6 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 4. Déplacer l'interface à l'endroit souhaité.
 5. Vérifier qu'elle ne bloque pas inutilement les mains ou le keycube.
 6. Ajuster sa rotation si nécessaire.
-
-**Capture d'écran :** Positionnement de l'interface virtuelle.
 
 ## Ajuster l'opacité de l'interface
 
