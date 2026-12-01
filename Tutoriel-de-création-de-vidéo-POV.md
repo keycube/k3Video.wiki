@@ -279,10 +279,11 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 
 1. Sélectionner le clip de l'interface.
 2. Ajouter le filtre « Opacité ».
-3. Réduire progressivement l'opacité.
-4. Trouver un équilibre entre la lisibilité du texte et la visibilité de l'environnement.
+<img alt="image" src="https://github.com/user-attachments/assets/6d16a746-698f-49b5-8429-e372a5f9322d" />
 
-**Capture d'écran :** Comparaison avant et après l'ajustement.
+
+3. Réduire progressivement l'opacité jusqu'à obtenir un résultat satisfaisant.
+<img src="https://github.com/user-attachments/assets/29e8c0e8-8275-494a-a514-0704260e9d03" />
 
 ## Synchroniser l'apparition du texte
 
