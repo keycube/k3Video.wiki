@@ -66,15 +66,13 @@ Configurer la GoPro HERO13 selon les paramètres recommandés.
 |Stabilisation | Activé |
 | Orientation | Selon le format souhaité |
 
-Consulter également la page wiki consacrée aux paramètres de la GoPro pour obtenir davantage de détails.
+Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] pour obtenir davantage de détails.
 
 ## Installer la caméra
 
 1. Fixer la caméra sur le support POV.
 2. Ajuster son orientation.
 3. Placer les mains et le keycube devant la caméra.
-4. Vérifier que les interactions avec le cube sont visibles.
-5. Vérifier qu'un espace suffisant est disponible pour l'interface virtuelle.
 
 **Capture d'écran :** Positionnement de la caméra.
 
@@ -94,7 +92,7 @@ Consulter également la page wiki consacrée aux paramètres de la GoPro pour ob
 2. Attendre quelques secondes avant de commencer les interactions.
 3. Manipuler le keycube en suivant le scénario prévu.
 4. Effectuer les mouvements de manière naturelle.
-5. Limiter les mouvements brusques de la tête.
+5. Limiter les mouvements brusques si possible
 6. Attendre quelques secondes avant d'arrêter l'enregistrement.
 7. Répéter la prise au besoin.
 
@@ -102,16 +100,23 @@ Consulter également la page wiki consacrée aux paramètres de la GoPro pour ob
 
 ## Accéder à l'interface web
 
-1. Accéder au dépôt du projet.
-2. Télécharger les fichiers nécessaires.
-3. Ouvrir le fichier `index.html` dans un navigateur web.
+1. Accéder à l'interface web de création de texte disponible sur [site du keycube](https://keycube.org/)
 
-**Capture d'écran :** Interface web à son ouverture.
+**OU**
+
+2. Accéder au dépôt du projet. [Dépôt keycube](https://github.com/keycube/k3Video)
+<img alt="image" src="https://github.com/user-attachments/assets/8e98506e-47ae-4385-a425-67c3712bc03e" />
+
+2.1 Télécharger le dossier "Interface Web".
+<img src="https://github.com/user-attachments/assets/35d4d9f2-416c-4e32-8621-85a518b73780" />
+
+2.2 Ouvrir le fichier `index.html` dans un navigateur web.
+
 
 ## Configurer l'interface
 
 1. Saisir le texte à afficher.
-2. Configurer les paramètres d'apparence disponibles.
+2. Configurer les paramètres d'apparence désirés.
 3. Configurer le mode d'apparition du texte.
 4. Vérifier la lisibilité de l'interface.
 5. Tester son fonctionnement avant l'enregistrement.
