@@ -116,12 +116,20 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 ## Configurer l'interface
 
 1. Saisir le texte à afficher.
+<img alt="4" src="https://github.com/user-attachments/assets/c1ce2da5-aab0-4900-b36b-dc3c10ddad4f" />
 2. Configurer les paramètres d'apparence désirés.
-3. Configurer le mode d'apparition du texte.
-4. Vérifier la lisibilité de l'interface.
-5. Tester son fonctionnement avant l'enregistrement.
+<img alt="5" src="https://github.com/user-attachments/assets/64539af1-0d08-4d79-837b-178a230f29e9" />
 
-**Capture d'écran :** Interface configurée.
+3. Configurer le mode d'apparition du texte.
+- Vitesse
+4. Tester son fonctionnement avant l'enregistrement.
+- Appuyer sur **"Type-it"** pour voir comment apparaîtera le texte
+5. Sélectionner **"Record video"** et ensuite **"Type-it"** pour enregistrer l'interface.
+<img alt="6" src="https://github.com/user-attachments/assets/0ddd1272-f658-4fc9-8a67-45fa120f3dbf" />
+
+6. Télécharger la vidéo
+<img alt="7" src="https://github.com/user-attachments/assets/ddcfa161-0848-4b63-beb7-abaae3657e99" />
+
 
 # Préparation des fichiers
 
