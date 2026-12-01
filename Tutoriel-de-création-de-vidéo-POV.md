@@ -335,11 +335,22 @@ Cette étape permet de donner l'impression que le texte est réellement génér�
 
 ## Exporter le fichier
 
-1. Cliquer sur « Exporter le fichier ».
-2. Choisir le dossier de destination.
-3. Donner un nom au fichier.
-4. Attendre la fin de l'exportation.
-5. Visionner la vidéo exportée.
+1. Ouvrir la page d'export : View -> Export
+<img alt="image" src="https://github.com/user-attachments/assets/2ca584a4-4354-47fd-b79f-4d720e61d8a1" />
+
+2. Cliquer sur "Export Video/Audio"
+<img alt="image" src="https://github.com/user-attachments/assets/cb539a15-d203-4ce4-864e-61bfef494166" />
+
+3. Choisir l'emplacement de la sauvegarde, le nom du fichier et ensuite "Save".
+<img alt="image" src="https://github.com/user-attachments/assets/e0b64018-23d1-4646-b875-d370dfa37fe4" />
+
+4. Un crochet vert sera affiché lorsque le téléchargement est terminé
+<img alt="image" src="https://github.com/user-attachments/assets/406bf1e4-6eb2-4c40-9548-45693bcf6bee" />
+
+5. Votre vidéo peut être retrouvée dans l'emplacement où vous l'avez sauvegarder.
+
+
+
 
 # Validation du résultat
 
@@ -350,9 +361,6 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
 - [ ] Le texte apparaît progressivement.
 - [ ] Les interactions sont synchronisées avec l'apparition du texte.
 - [ ] Le positionnement de l'interface est crédible.
-- [ ] Les couleurs sont adéquates.
-- [ ] Le niveau audio est adéquat.
-- [ ] Le format de la vidéo correspond à son utilisation.
 - [ ] La vidéo exportée ne contient aucune erreur visuelle.
 
 ## Synchronisation du texte
