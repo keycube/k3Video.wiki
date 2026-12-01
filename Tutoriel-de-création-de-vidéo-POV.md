@@ -179,26 +179,28 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 2. Drag and drop le fichier contenant vos séquences.
 <img alt="1" src="https://github.com/user-attachments/assets/16e6fbc2-3ff7-4d8c-a18f-d6e9d326d3aa" />
 
-3. Glissez la séquence que vous voulez dans la timeline.
+3. Glissez la séquence que vous voulez dans la timeline. (cela crée automatiquement la timeline)
 <img alt="3" src="https://github.com/user-attachments/assets/1c9e8df1-a49a-4d24-ab86-f2189fc2a6dd" />
 
-3. Ajouter la séquence à la liste de lecture.
-4. Répéter l'opération avec l'enregistrement de l'interface virtuelle.
+## Créer une nouvelle piste vidéo
 
-**Capture d'écran :** Fichiers importés dans la liste de lecture.
-
-## Créer la timeline
-
-1. Ouvrir le panneau de la timeline.
-2. Ajouter la séquence POV sur la piste vidéo V1.
 3. Ajouter une deuxième piste vidéo au-dessus de V1.
+- Clic droit sur V1
+<img alt="image" src="https://github.com/user-attachments/assets/98ed8d7b-1847-4acf-be99-91528d5dd0cb" />
+
+- La piste V2 est créée
+
+<img alt="image" src="https://github.com/user-attachments/assets/850e8650-937c-49e7-8898-8e49ed0be72d" />
+
 4. Placer l'enregistrement de l'interface virtuelle sur la piste V2.
+<img alt="8" src="https://github.com/user-attachments/assets/0c19f1b7-bdc7-435b-8513-70aa833a761c" />
 
-La piste supérieure permet de superposer l'interface virtuelle à la séquence POV.
 
-**Capture d'écran :** Organisation des pistes vidéo.
+**La piste V2 permet de superposer l'interface virtuelle à la séquence POV.**
 
-## Découper la séquence POV
+
+
+**## Découper la séquence POV À revoir**
 
 1. Identifier le début de la séquence à conserver.
 2. Positionner la tête de lecture à cet endroit.
@@ -209,16 +211,32 @@ La piste supérieure permet de superposer l'interface virtuelle à la séquence 
 
 ## Retirer l'arrière-plan de l'interface virtuelle
 
-Si l'interface a été enregistrée sur un fond de couleur uniforme :
-
 1. Sélectionner le clip de l'interface sur la piste V2.
 2. Ouvrir le panneau des filtres.
-3. Ajouter le filtre « Chroma Key: Simple ».
-4. Sélectionner la couleur de l'arrière-plan à retirer.
-5. Ajuster la tolérance du filtre.
-6. Vérifier que les éléments de l'interface restent visibles.
+<img alt="9" src="https://github.com/user-attachments/assets/eb62df52-3110-446f-ac68-6630a62811ab" />
 
-**Capture d'écran :** Configuration du filtre.
+3. Ajouter le filtre « Chroma Key: Simple ».
+<img alt="10" src="https://github.com/user-attachments/assets/11395735-ea37-4590-9431-22138c23d64d" />
+<img alt="11" src="https://github.com/user-attachments/assets/90f80d8f-a5ee-4b5d-9440-91221a1cf50c" />
+
+
+4. Sélectionner la couleur de l'arrière-plan à retirer.
+- Appuyer sur la pipette.
+- Appuyer sur le fond de couleur que vous voulez retirer.
+<img alt="12" src="https://github.com/user-attachments/assets/4e493593-56b9-48d3-bf09-5350c13f6481" />
+
+
+5. Ajuster la tolérance du filtre.
+Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de couleur
+<img alt="14" src="https://github.com/user-attachments/assets/daed1bcd-7141-4440-b971-b8d4db25308c" />
+<img alt="13" src="https://github.com/user-attachments/assets/412b0212-4083-409d-bc8c-601abe386f86" />
+
+
+6. Vérifier qu'il ne reste aucun contour de couleur sur les lettres.
+<img alt="15" src="https://github.com/user-attachments/assets/0909c9fe-ba16-4b0b-bdcb-e0859e62a939" />
+<img alt="16" src="https://github.com/user-attachments/assets/8a3d05c3-7db5-4bd5-b181-905968a8b251" />
+
+## Ajouter l'écran de l'interface
 
 ## Ajuster la taille et la position de l'interface
 
