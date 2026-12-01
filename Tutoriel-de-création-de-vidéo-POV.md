@@ -255,17 +255,25 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 ├── V2(fond de couleur)
 ├── V1(vidéo POV)
 
+6. Ajuster le fond de couleur pour qu'il soit de la même durée que le texte.
+- Cliquer et glisser sur les extrémités du clip pour le ralonger ou raccourcir
+
 <img alt="21" src="https://github.com/user-attachments/assets/5abd82ea-1f36-46ba-aa24-8b6eeee369ee" />
 
 
-## Ajuster la taille et la position de l'interface
+## Ajuster la taille du fond de couleur pour concorder avec le texte
 
-1. Sélectionner le clip de l'interface virtuelle.
-2. Ajouter le filtre « Taille, position et rotation ».
-3. Ajuster les dimensions de l'interface.
-4. Déplacer l'interface à l'endroit souhaité.
-5. Vérifier qu'elle ne bloque pas inutilement les mains ou le keycube.
-6. Ajuster sa rotation si nécessaire.
+1. Sélectionner le clip du fond de couleur.
+2. Ajouter le filtre « Crop : rectangle ».
+<img alt="image" src="https://github.com/user-attachments/assets/1a5d12f5-e271-49cf-ab36-a200becc5e2c" />
+
+3. Ajuster les dimensions de l'interface en clickant et glissant les petit carré autour du rectangle
+
+<img alt="image" src="https://github.com/user-attachments/assets/fa4c76fb-0c6f-4d00-a0b1-5dcee23fba60" />
+
+4. **IMPORTANT :** Appuyer sur **"Transparent"** pour voir le clip POV en dessous
+<img alt="image" src="https://github.com/user-attachments/assets/d5fe9dc0-5d62-40c7-8782-d891df54fa23" />
+
 
 ## Ajuster l'opacité de l'interface
 
