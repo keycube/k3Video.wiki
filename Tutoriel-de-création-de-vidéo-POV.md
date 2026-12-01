@@ -123,29 +123,6 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 
 **Capture d'écran :** Interface configurée.
 
-## Configurer le logiciel d'enregistrement d'écran
-
-1. Installer et ouvrir OBS Studio.
-2. Créer une nouvelle scène.
-3. Ajouter une source de capture de fenêtre.
-4. Sélectionner la fenêtre du navigateur.
-5. Ajuster la zone de capture.
-6. Configurer la résolution et la fréquence d'images.
-7. Désactiver les sources audio inutiles.
-8. Définir le dossier de destination des enregistrements.
-
-**Capture d'écran :** Configuration d'OBS Studio.
-
-## Enregistrer l'interface virtuelle
-
-1. Réinitialiser l'interface web.
-2. Démarrer l'enregistrement d'écran.
-3. Déclencher progressivement l'apparition du texte.
-4. Respecter autant que possible le rythme des interactions filmées.
-5. Attendre quelques secondes après l'apparition du dernier caractère.
-6. Arrêter l'enregistrement.
-7. Vérifier le résultat.
-
 # Préparation des fichiers
 
 ## Transférer les fichiers
@@ -173,7 +150,6 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 3. Donner un nom au projet.
 4. Sélectionner le mode vidéo correspondant au format souhaité.
 5. Créer le projet.
-6. Enregistrer le projet au format MLT.
 
 **Capture d'écran :** Création d'un nouveau projet.
 
