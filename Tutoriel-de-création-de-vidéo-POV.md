@@ -370,7 +370,4 @@ La synchronisation entre les interactions physiques et l'apparition du texte né
 La préparation du scénario et le contrôle du rythme des interactions permettent de réduire cette difficulté.
 
 # Résultat final
-
-Insérer un exemple de vidéo réalisée en suivant les étapes de ce tutoriel.
-
-Présenter également, si possible, une comparaison entre la séquence POV originale et le résultat final intégrant l'interface virtuelle.
+[Exemple de résultat](https://youtu.be/-ATFroTRqM0)
