@@ -272,38 +272,6 @@ Cette étape permet de donner l'impression que le texte est réellement génér�
 
 **Capture d'écran :** Synchronisation des deux pistes vidéo.
 
-## Ajuster les mouvements de l'interface (facultatif)
-
-Pour améliorer l'intégration visuelle de l'interface, il est possible d'ajuster manuellement sa position au cours de la vidéo.
-
-1. Sélectionner le filtre « Taille, position et rotation ».
-2. Activer les images clés (keyframes).
-3. Positionner la tête de lecture au début de la séquence.
-4. Définir la position initiale de l'interface.
-5. Avancer dans la timeline.
-6. Ajuster la position de l'interface.
-7. Répéter l'opération lorsque nécessaire.
-
-Cette méthode est principalement adaptée aux mouvements simples.
-
-## Ajuster les couleurs de la vidéo
-
-1. Sélectionner la séquence POV.
-2. Ajouter les filtres de correction colorimétrique nécessaires.
-3. Ajuster la luminosité.
-4. Ajuster le contraste.
-5. Ajuster la saturation.
-6. Vérifier que le résultat demeure naturel.
-
-## Ajuster l'audio
-
-1. Écouter l'audio original de la séquence POV.
-2. Ajuster son volume.
-3. Retirer les bruits indésirables lorsque possible.
-4. Ajouter une piste audio supplémentaire au besoin.
-5. Importer une musique ou des effets sonores si nécessaire.
-6. Vérifier l'équilibre entre les différentes sources audio.
-
 # Adaptation aux différents formats
 
 ## Format horizontal
@@ -320,8 +288,6 @@ Cette méthode est principalement adaptée aux mouvements simples.
 4. Redimensionner et repositionner l'interface virtuelle.
 5. Vérifier la visibilité des mains et du cube.
 6. Vérifier la lisibilité du texte.
-
-**Capture d'écran :** Comparaison des versions horizontale et verticale.
 
 # Exportation de la vidéo
 
@@ -361,22 +327,6 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
 - [ ] Le niveau audio est adéquat.
 - [ ] Le format de la vidéo correspond à son utilisation.
 - [ ] La vidéo exportée ne contient aucune erreur visuelle.
-
-# Limites de la méthode
-
-## Superposition des mains et de l'interface
-
-L'interface virtuelle étant placée sur une piste supérieure, elle apparaît devant les mains et le keycube lorsque ceux-ci traversent sa zone d'affichage.
-
-Des techniques de masquage peuvent être utilisées pour tenter de résoudre ce problème. Cependant, leur application manuelle peut nécessiter un temps de travail important.
-
-Il est donc recommandé d'anticiper le positionnement de l'interface dès le tournage.
-
-## Suivi des mouvements de caméra
-
-Les mouvements importants et les rotations de la caméra rendent le suivi automatique de l'interface difficile.
-
-L'utilisation d'images clés peut améliorer le résultat, mais ne permet pas nécessairement de reproduire parfaitement une interface ancrée dans un environnement tridimensionnel.
 
 ## Synchronisation du texte
 
