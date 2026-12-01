@@ -1,0 +1,367 @@
+# Tutoriel — Création d'une vidéo POV du keycube avec Shotcut
+
+# Objectif du tutoriel
+
+Ce tutoriel présente les différentes étapes nécessaires à la création d'une vidéo POV (Point of View) du keycube, intégrant une interface virtuelle sur laquelle du texte apparaît progressivement en fonction des interactions de l'utilisateur avec le cube.
+
+L'objectif est de proposer une méthode reproductible, accessible à une personne débutante en production vidéo et utilisant le logiciel open source Shotcut.
+
+# Matériel et logiciels nécessaires
+
+## Matériel
+
+- Un keycube ou un prototype.
+- Une caméra GoPro HERO12 ou une caméra équivalente.
+- Une carte mémoire.
+- Un support de caméra d'action permettant une prise de vue POV.
+  - Vous pouvez voir les accessoires que nous recommandons en haut de page ici [[Paramètres Gopro HERO12][
+- Un ordinateur.
+
+## Logiciels
+
+- Shotcut : logiciel de montage vidéo. [Lien pour le télécharger](https://www.shotcut.org/)
+- L'interface web développée dans le cadre du projet keycube Vidéo.
+
+# Préproduction
+
+## Définir le contenu de la vidéo
+
+Avant de commencer le tournage, déterminer :
+
+- La durée approximative.
+- Le texte que vous voulez afficher dans l'interface virtuelle.
+- Les interactions à effectuer avec le keycube.
+- Le format de diffusion souhaité. (Vertical ou horizontal)
+
+## Choisir le format de la vidéo
+
+Deux formats principaux peuvent être utilisés :
+
+| Format | Résolution finale | Utilisation |
+| --- | --- | --- |
+| Horizontal (16:9) | 1920 × 1080 | YouTube, site web, présentation |
+| Vertical (9:16) | 1080 × 1920 | Shorts, Reels, TikTok |
+
+- Le format doit idéalement être déterminé avant le tournage afin d'adapter le cadrage.
+
+- Si vous voulez utiliser votre vidéo aux deux formats, utilisez le mode de vue le plus large de votre caméra. (Hyperview pour la Gopro HER012)
+
+## Préparer l'environnement de tournage
+
+1. Choisir un environnement adapté au contenu de la vidéo.
+2. S'assurer que l'éclairage est suffisant.
+3. Préparer le keycube et les accessoires nécessaires.
+
+# Tournage de la vidéo POV
+
+## Configurer la caméra
+
+Configurer la GoPro HERO13 selon les paramètres recommandés.
+
+| Paramètre | Valeur recommandée |
+| --- | --- |
+| Résolution | 4K |
+| Fréquence d'images | 24 fps |
+| Objectif numérique | HyperView |
+|Stabilisation | Activé |
+| Orientation | Selon le format souhaité |
+
+Consulter également la page wiki consacrée aux paramètres de la GoPro pour obtenir davantage de détails.
+
+## Installer la caméra
+
+1. Fixer la caméra sur le support POV.
+2. Ajuster son orientation.
+3. Placer les mains et le keycube devant la caméra.
+4. Vérifier que les interactions avec le cube sont visibles.
+5. Vérifier qu'un espace suffisant est disponible pour l'interface virtuelle.
+
+**Capture d'écran :** Positionnement de la caméra.
+
+## Vérifier le cadrage
+
+1. Enregistrer une courte séquence de test.
+2. Visionner la séquence.
+3. Vérifier la visibilité des mains et du keycube.
+4. Vérifier l'espace disponible pour l'interface virtuelle.
+5. Ajuster l'angle de la caméra si nécessaire.
+
+**Capture d'écran :** Exemple d'un cadrage adéquat.
+
+## Enregistrer la séquence finale
+
+1. Démarrer l'enregistrement.
+2. Attendre quelques secondes avant de commencer les interactions.
+3. Manipuler le keycube en suivant le scénario prévu.
+4. Effectuer les mouvements de manière naturelle.
+5. Limiter les mouvements brusques de la tête.
+6. Attendre quelques secondes avant d'arrêter l'enregistrement.
+7. Répéter la prise au besoin.
+
+# Création de l'interface virtuelle
+
+## Accéder à l'interface web
+
+1. Accéder au dépôt du projet.
+2. Télécharger les fichiers nécessaires.
+3. Ouvrir le fichier `index.html` dans un navigateur web.
+
+**Capture d'écran :** Interface web à son ouverture.
+
+## Configurer l'interface
+
+1. Saisir le texte à afficher.
+2. Configurer les paramètres d'apparence disponibles.
+3. Configurer le mode d'apparition du texte.
+4. Vérifier la lisibilité de l'interface.
+5. Tester son fonctionnement avant l'enregistrement.
+
+**Capture d'écran :** Interface configurée.
+
+## Configurer le logiciel d'enregistrement d'écran
+
+1. Installer et ouvrir OBS Studio.
+2. Créer une nouvelle scène.
+3. Ajouter une source de capture de fenêtre.
+4. Sélectionner la fenêtre du navigateur.
+5. Ajuster la zone de capture.
+6. Configurer la résolution et la fréquence d'images.
+7. Désactiver les sources audio inutiles.
+8. Définir le dossier de destination des enregistrements.
+
+**Capture d'écran :** Configuration d'OBS Studio.
+
+## Enregistrer l'interface virtuelle
+
+1. Réinitialiser l'interface web.
+2. Démarrer l'enregistrement d'écran.
+3. Déclencher progressivement l'apparition du texte.
+4. Respecter autant que possible le rythme des interactions filmées.
+5. Attendre quelques secondes après l'apparition du dernier caractère.
+6. Arrêter l'enregistrement.
+7. Vérifier le résultat.
+
+# Préparation des fichiers
+
+## Transférer les fichiers
+
+Transférer la séquence POV de la caméra vers l'ordinateur et récupérer l'enregistrement de l'interface virtuelle.
+
+## Organiser les fichiers
+
+Il est recommandé de créer une structure de dossiers permettant de retrouver facilement les différents éléments du projet.
+
+    keycube-video/
+    ├── Sources/
+    │   ├── POV/
+    │   ├── Interface/
+    │   └── Audio/
+    ├── Projet/
+    └── Exports/
+
+# Montage vidéo dans Shotcut
+
+## Créer un nouveau projet
+
+1. Ouvrir Shotcut.
+2. Sélectionner le dossier du projet.
+3. Donner un nom au projet.
+4. Sélectionner le mode vidéo correspondant au format souhaité.
+5. Créer le projet.
+6. Enregistrer le projet au format MLT.
+
+**Capture d'écran :** Création d'un nouveau projet.
+
+## Importer les fichiers
+
+1. Cliquer sur « Ouvrir un fichier ».
+2. Sélectionner la séquence POV.
+3. Ajouter la séquence à la liste de lecture.
+4. Répéter l'opération avec l'enregistrement de l'interface virtuelle.
+
+**Capture d'écran :** Fichiers importés dans la liste de lecture.
+
+## Créer la timeline
+
+1. Ouvrir le panneau de la timeline.
+2. Ajouter la séquence POV sur la piste vidéo V1.
+3. Ajouter une deuxième piste vidéo au-dessus de V1.
+4. Placer l'enregistrement de l'interface virtuelle sur la piste V2.
+
+La piste supérieure permet de superposer l'interface virtuelle à la séquence POV.
+
+**Capture d'écran :** Organisation des pistes vidéo.
+
+## Découper la séquence POV
+
+1. Identifier le début de la séquence à conserver.
+2. Positionner la tête de lecture à cet endroit.
+3. Utiliser la fonction de division du clip (raccourci S).
+4. Supprimer la portion inutilisée.
+5. Répéter l'opération à la fin de la séquence.
+6. Retirer les autres portions inutiles au besoin.
+
+## Retirer l'arrière-plan de l'interface virtuelle
+
+Si l'interface a été enregistrée sur un fond de couleur uniforme :
+
+1. Sélectionner le clip de l'interface sur la piste V2.
+2. Ouvrir le panneau des filtres.
+3. Ajouter le filtre « Chroma Key: Simple ».
+4. Sélectionner la couleur de l'arrière-plan à retirer.
+5. Ajuster la tolérance du filtre.
+6. Vérifier que les éléments de l'interface restent visibles.
+
+**Capture d'écran :** Configuration du filtre.
+
+## Ajuster la taille et la position de l'interface
+
+1. Sélectionner le clip de l'interface virtuelle.
+2. Ajouter le filtre « Taille, position et rotation ».
+3. Ajuster les dimensions de l'interface.
+4. Déplacer l'interface à l'endroit souhaité.
+5. Vérifier qu'elle ne bloque pas inutilement les mains ou le keycube.
+6. Ajuster sa rotation si nécessaire.
+
+**Capture d'écran :** Positionnement de l'interface virtuelle.
+
+## Ajuster l'opacité de l'interface
+
+1. Sélectionner le clip de l'interface.
+2. Ajouter le filtre « Opacité ».
+3. Réduire progressivement l'opacité.
+4. Trouver un équilibre entre la lisibilité du texte et la visibilité de l'environnement.
+
+**Capture d'écran :** Comparaison avant et après l'ajustement.
+
+## Synchroniser l'apparition du texte
+
+Cette étape permet de donner l'impression que le texte est réellement généré par les interactions avec le keycube.
+
+1. Identifier la première interaction avec le cube.
+2. Identifier l'apparition du premier caractère dans l'enregistrement de l'interface.
+3. Déplacer le clip de l'interface pour synchroniser ces deux événements.
+4. Visionner la séquence.
+5. Vérifier la synchronisation des interactions suivantes.
+6. Découper et ajuster les portions de l'interface au besoin.
+7. Réenregistrer l'interface si les écarts sont trop importants.
+
+**Capture d'écran :** Synchronisation des deux pistes vidéo.
+
+## Ajuster les mouvements de l'interface (facultatif)
+
+Pour améliorer l'intégration visuelle de l'interface, il est possible d'ajuster manuellement sa position au cours de la vidéo.
+
+1. Sélectionner le filtre « Taille, position et rotation ».
+2. Activer les images clés (keyframes).
+3. Positionner la tête de lecture au début de la séquence.
+4. Définir la position initiale de l'interface.
+5. Avancer dans la timeline.
+6. Ajuster la position de l'interface.
+7. Répéter l'opération lorsque nécessaire.
+
+Cette méthode est principalement adaptée aux mouvements simples.
+
+## Ajuster les couleurs de la vidéo
+
+1. Sélectionner la séquence POV.
+2. Ajouter les filtres de correction colorimétrique nécessaires.
+3. Ajuster la luminosité.
+4. Ajuster le contraste.
+5. Ajuster la saturation.
+6. Vérifier que le résultat demeure naturel.
+
+## Ajuster l'audio
+
+1. Écouter l'audio original de la séquence POV.
+2. Ajuster son volume.
+3. Retirer les bruits indésirables lorsque possible.
+4. Ajouter une piste audio supplémentaire au besoin.
+5. Importer une musique ou des effets sonores si nécessaire.
+6. Vérifier l'équilibre entre les différentes sources audio.
+
+# Adaptation aux différents formats
+
+## Format horizontal
+
+- Vérifier que le projet utilise un format 16:9.
+- Vérifier le positionnement de l'interface.
+- Vérifier la visibilité du keycube.
+
+## Adaptation au format vertical
+
+1. Enregistrer une copie du projet.
+2. Modifier le mode vidéo pour utiliser un format 9:16.
+3. Ajuster le cadrage de la séquence POV.
+4. Redimensionner et repositionner l'interface virtuelle.
+5. Vérifier la visibilité des mains et du cube.
+6. Vérifier la lisibilité du texte.
+
+**Capture d'écran :** Comparaison des versions horizontale et verticale.
+
+# Exportation de la vidéo
+
+## Configurer l'exportation
+
+1. Ouvrir le panneau « Exporter ».
+2. Sélectionner un préréglage H.264.
+3. Vérifier les paramètres d'exportation.
+
+| Paramètre | Valeur recommandée |
+| --- | --- |
+| Format | MP4 |
+| Codec vidéo | H.264 |
+| Résolution horizontale | 1920 × 1080 |
+| Résolution verticale | 1080 × 1920 |
+| Fréquence d'images | 24 fps |
+| Codec audio | AAC |
+
+## Exporter le fichier
+
+1. Cliquer sur « Exporter le fichier ».
+2. Choisir le dossier de destination.
+3. Donner un nom au fichier.
+4. Attendre la fin de l'exportation.
+5. Visionner la vidéo exportée.
+
+# Validation du résultat
+
+Avant de considérer la vidéo comme terminée, vérifier les éléments suivants :
+
+- [ ] Les mains et le keycube sont suffisamment visibles.
+- [ ] L'interface virtuelle est lisible.
+- [ ] Le texte apparaît progressivement.
+- [ ] Les interactions sont synchronisées avec l'apparition du texte.
+- [ ] Le positionnement de l'interface est crédible.
+- [ ] Les couleurs sont adéquates.
+- [ ] Le niveau audio est adéquat.
+- [ ] Le format de la vidéo correspond à son utilisation.
+- [ ] La vidéo exportée ne contient aucune erreur visuelle.
+
+# Limites de la méthode
+
+## Superposition des mains et de l'interface
+
+L'interface virtuelle étant placée sur une piste supérieure, elle apparaît devant les mains et le keycube lorsque ceux-ci traversent sa zone d'affichage.
+
+Des techniques de masquage peuvent être utilisées pour tenter de résoudre ce problème. Cependant, leur application manuelle peut nécessiter un temps de travail important.
+
+Il est donc recommandé d'anticiper le positionnement de l'interface dès le tournage.
+
+## Suivi des mouvements de caméra
+
+Les mouvements importants et les rotations de la caméra rendent le suivi automatique de l'interface difficile.
+
+L'utilisation d'images clés peut améliorer le résultat, mais ne permet pas nécessairement de reproduire parfaitement une interface ancrée dans un environnement tridimensionnel.
+
+## Synchronisation du texte
+
+La synchronisation entre les interactions physiques et l'apparition du texte nécessite des ajustements manuels.
+
+La préparation du scénario et le contrôle du rythme des interactions permettent de réduire cette difficulté.
+
+# Résultat final
+
+Insérer un exemple de vidéo réalisée en suivant les étapes de ce tutoriel.
+
+Présenter également, si possible, une comparaison entre la séquence POV originale et le résultat final intégrant l'interface virtuelle.
