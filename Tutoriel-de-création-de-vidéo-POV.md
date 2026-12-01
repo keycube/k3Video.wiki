@@ -146,17 +146,34 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 ## Créer un nouveau projet
 
 1. Ouvrir Shotcut.
-2. Sélectionner le dossier du projet.
+  - Cette page s'ouvre automatiquement
+<img alt="image" src="https://github.com/user-attachments/assets/46c630af-c152-46d3-aa75-a99a179f432a" />
+
+2. Sélectionner l'endroit où vous voulez sauvegarder votre projet.
+<img alt="image" src="https://github.com/user-attachments/assets/a1adf002-f812-43f0-9a0f-e5e3fcb5c0e5" />
+
 3. Donner un nom au projet.
+<img alt="image" src="https://github.com/user-attachments/assets/38b44e5c-88f7-430d-a600-cc9e9e13123c" />
+
 4. Sélectionner le mode vidéo correspondant au format souhaité.
-5. Créer le projet.
+<img alt="image" src="https://github.com/user-attachments/assets/11447dda-8a4f-42d2-aa99-0037ef97b20d" />
+
+5. Créer le projet en appuyant sur "Start".
+<img alt="image" src="https://github.com/user-attachments/assets/fcaff66e-3c5e-4758-9d41-040f8e329359" />
 
 **Capture d'écran :** Création d'un nouveau projet.
 
 ## Importer les fichiers
 
-1. Cliquer sur « Ouvrir un fichier ».
-2. Sélectionner la séquence POV.
+1. Sélectionne "Playlist"
+<img alt="2" src="https://github.com/user-attachments/assets/ec03e42a-6f5c-4f25-b6aa-34d68530cda4" />
+
+2. Drag and drop le fichier contenant vos séquences.
+<img alt="1" src="https://github.com/user-attachments/assets/16e6fbc2-3ff7-4d8c-a18f-d6e9d326d3aa" />
+
+3. Glissez la séquence que vous voulez dans la timeline.
+<img alt="3" src="https://github.com/user-attachments/assets/1c9e8df1-a49a-4d24-ab86-f2189fc2a6dd" />
+
 3. Ajouter la séquence à la liste de lecture.
 4. Répéter l'opération avec l'enregistrement de l'interface virtuelle.
 
