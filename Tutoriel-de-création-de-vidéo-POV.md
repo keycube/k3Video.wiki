@@ -10,11 +10,11 @@ L'objectif est de proposer une méthode reproductible, accessible à une personn
 
 ## Matériel
 
-- Un keycube ou un prototype.
+- Un keycube
 - Une caméra GoPro HERO12 ou une caméra équivalente.
 - Une carte mémoire.
 - Un support de caméra d'action permettant une prise de vue POV.
-  - Vous pouvez voir les accessoires que nous recommandons en haut de page ici [[Paramètres Gopro HERO12][
+  - Vous pouvez voir les accessoires que nous recommandons en haut de page ici [[Paramètres Gopro HERO12]]
 - Un ordinateur.
 
 ## Logiciels
@@ -44,7 +44,7 @@ Deux formats principaux peuvent être utilisés :
 
 - Le format doit idéalement être déterminé avant le tournage afin d'adapter le cadrage.
 
-- Si vous voulez utiliser votre vidéo aux deux formats, utilisez le mode de vue le plus large de votre caméra. (Hyperview pour la Gopro HER012)
+- Si vous voulez utiliser votre vidéo aux deux formats, utilisez le mode de vue le plus large de votre caméra. **(Hyperview pour la Gopro HERO12)**
 
 ## Préparer l'environnement de tournage
 
@@ -70,11 +70,10 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 
 ## Installer la caméra
 
-1. Fixer la caméra sur le support POV.
+1. Fixer la caméra sur le support POV. **(Harnais de corps)**
 2. Ajuster son orientation.
 3. Placer les mains et le keycube devant la caméra.
-
-**Capture d'écran :** Positionnement de la caméra.
+<img alt="image" src="https://github.com/user-attachments/assets/066029ef-595a-4d09-b058-8effc6ce5984" />
 
 ## Vérifier le cadrage
 
@@ -84,7 +83,11 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 4. Vérifier l'espace disponible pour l'interface virtuelle.
 5. Ajuster l'angle de la caméra si nécessaire.
 
-**Capture d'écran :** Exemple d'un cadrage adéquat.
+**Exemple de cadrage adéquat**
+- Bonne visibilité du keycube
+- Espace suffisant au dessus du keycube pour afficher l'interface et le texte.
+<img alt="image" src="https://github.com/user-attachments/assets/defafc28-c521-4595-8c90-e896d6a13875" />
+
 
 ## Enregistrer la séquence finale
 
@@ -118,10 +121,18 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 1. Saisir le texte à afficher.
 <img alt="4" src="https://github.com/user-attachments/assets/c1ce2da5-aab0-4900-b36b-dc3c10ddad4f" />
 2. Configurer les paramètres d'apparence désirés.
+
+- Vitesse d'apparition des lettres
+- Font
+- Couleur de font
+- Couleur fond d'écran
+- Curseur
+- Taille du texte
+- Délais avant apparition du texte **(flexibilité en montage)**
+- Délais après apparition du texte
+
 <img alt="5" src="https://github.com/user-attachments/assets/64539af1-0d08-4d79-837b-178a230f29e9" />
 
-3. Configurer le mode d'apparition du texte.
-- Vitesse
 4. Tester son fonctionnement avant l'enregistrement.
 - Appuyer sur **"Type-it"** pour voir comment apparaîtera le texte
 5. Sélectionner **"Record video"** et ensuite **"Type-it"** pour enregistrer l'interface.
@@ -154,7 +165,7 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 ## Créer un nouveau projet
 
 1. Ouvrir Shotcut.
-  - Cette page s'ouvre automatiquement
+  - Cette page s'ouvre automatiquement au lancement du logiciel
 <img alt="image" src="https://github.com/user-attachments/assets/46c630af-c152-46d3-aa75-a99a179f432a" />
 
 2. Sélectionner l'endroit où vous voulez sauvegarder votre projet.
@@ -168,8 +179,6 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 
 5. Créer le projet en appuyant sur "Start".
 <img alt="image" src="https://github.com/user-attachments/assets/fcaff66e-3c5e-4758-9d41-040f8e329359" />
-
-**Capture d'écran :** Création d'un nouveau projet.
 
 ## Importer les fichiers
 
