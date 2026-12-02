@@ -209,7 +209,7 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 
 
 
-**## Découper la séquence POV À revoir**
+## Découper la séquence POV À revoir
 
 1. Identifier le début de la séquence à conserver.
 2. Positionner la tête de lecture à cet endroit.
@@ -261,7 +261,9 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 5. S'assurer que le fond de couleur est au dessus de la vidéo POV et en dessous du texte
 
 ├── V3(Texte de l'interface)
+
 ├── V2(fond de couleur)
+
 ├── V1(vidéo POV)
 
 6. Ajuster le fond de couleur pour qu'il soit de la même durée que le texte.
