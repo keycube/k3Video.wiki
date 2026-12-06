@@ -1,10 +1,8 @@
-# Tutoriel — Création d'une vidéo POV du keycube avec Shotcut
+# Objectif
 
-# Objectif du tutoriel
+Ce tutoriel présente les différentes étapes nécessaires à la création d'une vidéo de type _POV_ (_Point of View_) pour le keycube, intégrant une interface virtuelle sur laquelle du texte apparaît progressivement en fonction des interactions de la personne utilisatrice avec l'appareil.
 
-Ce tutoriel présente les différentes étapes nécessaires à la création d'une vidéo POV (Point of View) du keycube, intégrant une interface virtuelle sur laquelle du texte apparaît progressivement en fonction des interactions de l'utilisateur avec le cube.
-
-L'objectif est de proposer une méthode reproductible, accessible à une personne débutante en production vidéo et utilisant le logiciel open source Shotcut.
+L'objectif est de proposer une méthode reproductible, accessible à une personne débutante en production vidéo et utilisant le logiciel _open source_ **Shotcut**.
 
 # Matériel et logiciels nécessaires
 
