@@ -29,7 +29,7 @@ L'objectif est de proposer une méthode reproductible, accessible à une personn
 
 Avant de commencer le tournage, déterminer :
 
-- La durée approximative.
+- La durée approximative (30-60 secondes)
 - Le texte que vous voulez afficher dans l'interface virtuelle.
 - Les interactions à effectuer avec le keycube.
 - Le format de diffusion souhaité. (Vertical ou horizontal)
@@ -49,9 +49,10 @@ Deux formats principaux peuvent être utilisés :
 
 ## Préparer l'environnement de tournage
 
-1. Choisir un environnement adapté au contenu de la vidéo.
-2. S'assurer que l'éclairage est suffisant.
-3. Préparer le keycube et les accessoires nécessaires.
+1. Choisir un environnement adapté au contenu de la vidéo
+  - En extérieur
+  - Bien éclairé
+2. Préparer le keycube et les accessoires nécessaires
 
 # Tournage de la vidéo POV
 
@@ -78,37 +79,37 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 
 ## Vérifier le cadrage
 
-1. Enregistrer une courte séquence de test.
-2. Visionner la séquence.
-3. Vérifier la visibilité des mains et du keycube.
-4. Vérifier l'espace disponible pour l'interface virtuelle.
-5. Ajuster l'angle de la caméra si nécessaire.
+1. Enregistrer une courte séquence de test
+2. Visionner la séquence
+3. Vérifier la visibilité des mains et du keycube
+4. Vérifier l'espace disponible pour l'interface virtuelle
+5. Ajuster l'angle de la caméra si nécessaire
 
 **Exemple de cadrage adéquat**
 - Bonne visibilité du keycube
-- Espace suffisant au dessus du keycube pour afficher l'interface et le texte.
+- Espace suffisant au dessus du keycube pour afficher l'interface et le texte
 <img alt="image" src="https://github.com/user-attachments/assets/defafc28-c521-4595-8c90-e896d6a13875" />
 
 
 ## Enregistrer la séquence finale
 
-1. Démarrer l'enregistrement.
-2. Attendre quelques secondes avant de commencer les interactions.
-3. Manipuler le keycube en suivant le scénario prévu.
-4. Effectuer les mouvements de manière naturelle.
+1. Démarrer l'enregistrement
+2. Attendre quelques secondes avant de commencer les interactions
+3. Manipuler le keycube en suivant le scénario prévu
+4. Effectuer les mouvements de manière naturelle
 5. Limiter les mouvements brusques si possible
-6. Attendre quelques secondes avant d'arrêter l'enregistrement.
-7. Répéter la prise au besoin.
+6. Attendre quelques secondes avant d'arrêter l'enregistrement
+7. Répéter la prise au besoin
 
 # Création de l'interface virtuelle
 
 ## Accéder à l'interface web
 
-1. Accéder à l'interface web de création de texte disponible sur [site du keycube](https://keycube.org/)
+1. Accéder à l'interface web de création de texte disponible [ici](https://keycube.github.io/k3Video/InterfaceWeb/)
 
 **OU**
 
-2. Accéder au dépôt du projet. [Dépôt keycube](https://github.com/keycube/k3Video)
+2. Accéder au dépôt du projet. [Dépôt keycube](https://github.com/keycube/k3Video) (Open source)
 <img alt="image" src="https://github.com/user-attachments/assets/8e98506e-47ae-4385-a425-67c3712bc03e" />
 
 2.1 Télécharger le dossier "Interface Web".
@@ -124,9 +125,9 @@ Consulter également la page wiki consacrée aux [[Angles de vue GoPro HERO12]] 
 2. Configurer les paramètres d'apparence désirés.
 
 - Vitesse d'apparition des lettres
-- Font
-- Couleur de font
-- Couleur fond d'écran
+- Police
+- Couleur de police
+- Couleur de fond
 - Curseur
 - Taille du texte
 - Délais avant apparition du texte **(flexibilité en montage)**
@@ -176,9 +177,13 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 <img alt="image" src="https://github.com/user-attachments/assets/38b44e5c-88f7-430d-a600-cc9e9e13123c" />
 
 4. Sélectionner le mode vidéo correspondant au format souhaité.
+- **4K UHD 2160p 24 fps** (Format horizontal résolution 4k)
+- **HD 1080p 24 fps** (Format horizontal résolution HD)
+- **Social media**
+  - > **Vertical HD 30 fps** (Format vertical pour réseaux-sociaux)
 <img alt="image" src="https://github.com/user-attachments/assets/11447dda-8a4f-42d2-aa99-0037ef97b20d" />
 
-5. Créer le projet en appuyant sur "Start".
+5. Créer le projet en appuyant sur « Start ».
 <img alt="image" src="https://github.com/user-attachments/assets/fcaff66e-3c5e-4758-9d41-040f8e329359" />
 
 ## Importer les fichiers
@@ -186,10 +191,10 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 1. Sélectionne "Playlist"
 <img alt="2" src="https://github.com/user-attachments/assets/ec03e42a-6f5c-4f25-b6aa-34d68530cda4" />
 
-2. Drag and drop le fichier contenant vos séquences.
+2. Déplacer le fichier contenant vos séquences dans la section **Playlist**
 <img alt="1" src="https://github.com/user-attachments/assets/16e6fbc2-3ff7-4d8c-a18f-d6e9d326d3aa" />
 
-3. Glissez la séquence que vous voulez dans la timeline. (cela crée automatiquement la timeline)
+3. Glissez la séquence que vous voulez dans la timeline. (Cela crée automatiquement la timeline)
 <img alt="3" src="https://github.com/user-attachments/assets/1c9e8df1-a49a-4d24-ab86-f2189fc2a6dd" />
 
 ## Créer une nouvelle piste vidéo
@@ -236,7 +241,7 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 <img alt="12" src="https://github.com/user-attachments/assets/4e493593-56b9-48d3-bf09-5350c13f6481" />
 
 
-5. Ajuster la tolérance du filtre.
+5. Ajuster la tolérance du filtre. (**Environ 65%** semble correcte pour éviter d'avoir encore de la couleur tout en restant visible)
 Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de couleur
 <img alt="14" src="https://github.com/user-attachments/assets/daed1bcd-7141-4440-b971-b8d4db25308c" />
 <img alt="13" src="https://github.com/user-attachments/assets/412b0212-4083-409d-bc8c-601abe386f86" />
@@ -247,7 +252,7 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 <img alt="16" src="https://github.com/user-attachments/assets/8a3d05c3-7db5-4bd5-b181-905968a8b251" />
 
 ## Ajouter l'écran de l'interface
-1. File -> Open other
+1. File -> Open other **(ctrl + shift + O)** raccourci clavier
 <img alt="17" src="https://github.com/user-attachments/assets/7675fc48-b3da-4e8d-8fe1-eee340435ddd" />
 
 2. Color
