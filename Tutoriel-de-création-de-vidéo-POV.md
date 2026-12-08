@@ -189,13 +189,13 @@ Il est recommandé de créer une structure de dossiers permettant de retrouver f
 ## Importer les fichiers
 
 1. Sélectionne "Playlist"
-<img alt="2" src="https://github.com/user-attachments/assets/ec03e42a-6f5c-4f25-b6aa-34d68530cda4" />
+<img alt="image" src="https://github.com/user-attachments/assets/81ec7917-8acd-4a3c-8428-931c164da1da" />
 
 2. Déplacer le fichier contenant vos séquences dans la section **Playlist**
-<img alt="1" src="https://github.com/user-attachments/assets/16e6fbc2-3ff7-4d8c-a18f-d6e9d326d3aa" />
+<img alt="image" src="https://github.com/user-attachments/assets/72778e70-3975-4a05-acb5-69de7c8205d6" />
 
 3. Glissez la séquence que vous voulez dans la timeline. (Cela crée automatiquement la timeline)
-<img alt="3" src="https://github.com/user-attachments/assets/1c9e8df1-a49a-4d24-ab86-f2189fc2a6dd" />
+<img alt="image" src="https://github.com/user-attachments/assets/76d66c0e-6051-4705-a754-9c3465ee73ff" />
 
 ## Créer une nouvelle piste vidéo
 
