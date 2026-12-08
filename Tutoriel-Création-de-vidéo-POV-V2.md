@@ -354,27 +354,23 @@ Cette étape donne l'impression que le texte est réellement produit par les int
  
 1. Sélectionner le clip du fond de couleur (V2).
 2. Ajouter le filtre **« Crop: Rectangle »**.
- 
-<img alt="Filtre Crop Rectangle" src="https://github.com/user-attachments/assets/1a5d12f5-e271-49cf-ab36-a200becc5e2c" />
+
+<img alt="69" src="https://github.com/user-attachments/assets/ee4cdb50-07a1-4553-97bd-42962564a8ff" />
  
 3. **Important :** cliquer sur **« Transparent »** pour voir la séquence POV en dessous.
- 
-<img alt="Option Transparent" src="https://github.com/user-attachments/assets/d5fe9dc0-5d62-40c7-8782-d891df54fa23" />
- 
 4. Ajuster les dimensions en cliquant et en glissant les petits carrés autour du rectangle, de façon à encadrer le texte.
- 
-<img alt="Ajustement du rectangle" src="https://github.com/user-attachments/assets/fa4c76fb-0c6f-4d00-a0b1-5dcee23fba60" />
+<img alt="71 transparent 2" src="https://github.com/user-attachments/assets/bf1b460a-02ad-4704-8215-38ac6dfe0b33" />
  
 ### Rendre le fond semi-transparent
  
 1. Sélectionner le clip du **fond de couleur (V2)**. N'appliquez pas ce filtre au texte, sinon il deviendra transparent lui aussi.
 2. Ajouter le filtre **« Opacity »**.
- 
-<img alt="Filtre Opacity" src="https://github.com/user-attachments/assets/6d16a746-698f-49b5-8429-e372a5f9322d" />
+
+<img alt="72" src="https://github.com/user-attachments/assets/8779318b-d9c5-45d5-85aa-cfff7100bc3c" />
  
 3. Réduire progressivement l'opacité jusqu'à obtenir un résultat satisfaisant.
  
-<img alt="Réglage de l'opacité" src="https://github.com/user-attachments/assets/29e8c0e8-8275-494a-a514-0704260e9d03" />
+<img alt="73" src="https://github.com/user-attachments/assets/e6c1526c-7de6-4a9e-b6c4-c66bbaa70000" />
  
 ## 6.9 Visionner et vérifier
  
