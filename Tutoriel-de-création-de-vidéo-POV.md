@@ -284,12 +284,13 @@ Augmenter ou diminuer la valeur de "Distance" permet de retirer le fond de coule
 2. Ajouter le filtre « Crop : rectangle ».
 <img alt="image" src="https://github.com/user-attachments/assets/1a5d12f5-e271-49cf-ab36-a200becc5e2c" />
 
-3. Ajuster les dimensions de l'interface en clickant et glissant les petit carré autour du rectangle
+3. **IMPORTANT :** Appuyer sur **"Transparent"** pour voir le clip POV en dessous
+<img alt="image" src="https://github.com/user-attachments/assets/d5fe9dc0-5d62-40c7-8782-d891df54fa23" />
+
+4. Ajuster les dimensions de l'interface en clickant et glissant les petit carré autour du rectangle
 
 <img alt="image" src="https://github.com/user-attachments/assets/fa4c76fb-0c6f-4d00-a0b1-5dcee23fba60" />
 
-4. **IMPORTANT :** Appuyer sur **"Transparent"** pour voir le clip POV en dessous
-<img alt="image" src="https://github.com/user-attachments/assets/d5fe9dc0-5d62-40c7-8782-d891df54fa23" />
 
 
 ## Ajuster l'opacité de l'interface
@@ -310,7 +311,7 @@ Cette étape permet de donner l'impression que le texte est réellement génér�
 2. Identifier l'apparition du premier caractère dans l'enregistrement de l'interface.
 3. Déplacer le clip de l'interface pour synchroniser ces deux événements.
 4. Visionner la séquence.
-5. Vérifier la synchronisation des interactions suivantes.
+5. Vérifier la synchronisation des interactions suivantes avec le cube.
 6. Découper et ajuster les portions de l'interface au besoin.
 7. Réenregistrer l'interface si les écarts sont trop importants.
 
