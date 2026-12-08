@@ -1,24 +1,27 @@
 # Objectif
 
-Ce tutoriel présente les différentes étapes nécessaires à la création d'une vidéo de type _POV_ (_Point of View_) pour le keycube, intégrant une interface virtuelle sur laquelle du texte apparaît progressivement en fonction des interactions de la personne utilisatrice avec l'appareil.
+Ce tutoriel présente les différentes étapes nécessaires à la création d'une vidéo de vue en première personne pour le keycube, intégrant une interface virtuelle sur laquelle du texte apparaît progressivement en fonction des interactions de la personne utilisatrice avec l'appareil.
 
 L'objectif est de proposer une méthode reproductible, accessible à une personne débutante en production vidéo et utilisant le logiciel _open source_ **Shotcut**.
 
-# Matériel et logiciels nécessaires
+# Nécessaires
 
 ## Matériel
 
 - Un keycube
-- Une caméra GoPro HERO12 ou une caméra équivalente.
-- Une carte mémoire.
-- Un support de caméra d'action permettant une prise de vue POV.
-  - Vous pouvez voir les accessoires que nous recommandons en haut de page ici [[Paramètres Gopro HERO12]]
-- Un ordinateur.
+- Une caméra GoPro HERO12 ou une caméra équivalente
+- Une carte mémoire
+- Un ordinateur
+- Un support de caméra d'action permettant une prise de vue en première personne
+  - Harnais de corps
+  - J-Hook (monture en plastique pour connecter la Gopro au Harnais
+  - Vis à caméra
+  - [Exemple d'ensemble complet](https://www.amazon.ca/Sametop-Harness-Compatible-Session-Cameras/dp/B0C7ZG3VVY/ref=asc_df_B0C7ZG3VVY?mcid=0e34be12427d3aa09f08647e4ad9b972&tag=googleshopc0c-20&linkCode=df0&hvadid=706724917104&hvpos=&hvnetw=g&hvrand=4235309176568052406&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9000344&hvtargid=pla-2188534278680&psc=1&hvocijid=4235309176568052406-B0C7ZG3VVY-&hvexpln=0&gad_source=1)
 
 ## Logiciels
 
-- Shotcut : logiciel de montage vidéo. [Lien pour le télécharger](https://www.shotcut.org/)
-- L'interface web développée dans le cadre du projet keycube Vidéo.
+- Shotcut : logiciel de montage vidéo (gratuit et compatible macOS, Lunix et Windows) [Lien pour le télécharger](https://www.shotcut.org/download/)
+- [L'interface web](https://keycube.github.io/k3Video/InterfaceWeb/) développée dans le cadre du projet keycube Vidéo
 
 # Préproduction
 
