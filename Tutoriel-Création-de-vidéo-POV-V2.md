@@ -20,8 +20,6 @@ La méthode se veut reproductible et accessible à une personne débutante en pr
  
 > **Conseil :** enregistrez votre projet Shotcut souvent (**Ctrl + S**, ou **Cmd + S** sur macOS).
  
----
- 
 # 1. Matériel et logiciels
  
 ## Matériel
@@ -41,8 +39,6 @@ La méthode se veut reproductible et accessible à une personne débutante en pr
 - **Shotcut** : logiciel de montage vidéo gratuit, compatible macOS, Linux et Windows. [Télécharger Shotcut](https://www.shotcut.org/download/)
 - **[L'interface web](https://keycube.github.io/k3Video/InterfaceWeb/)** développée dans le cadre du projet keycube Vidéo
  
----
- 
 # 2. Préproduction
  
 ## Choisir le format de la vidéo
@@ -51,7 +47,7 @@ Le format doit être choisi **avant le tournage**, car il détermine le cadrage.
  
 | Format | Résolution finale | Utilisation |
 | --- | --- | --- |
-| Horizontal (16:9) | 1920 × 1080 | YouTube, site web, présentation |
+| Horizontal (16:9) | 1920 × 1080 ou 4k | YouTube, site web, présentation |
 | Vertical (9:16) | 1080 × 1920 | Shorts, Reels, TikTok |
  
 - Si vous voulez utiliser la vidéo dans les deux formats, choisissez le mode de vue le plus large de votre caméra afin de garder de la marge pour recadrer (voir [[Angles de vue GoPro HERO12]]).
@@ -66,18 +62,10 @@ Utilisez **la même fréquence d'images partout** : à la caméra, dans le proje
  
 Avant de tourner, déterminez :
  
-- la durée approximative de la vidéo (30 à 60 secondes) ;
-- le texte à afficher dans l'interface virtuelle ;
-- les interactions à effectuer avec le keycube.
- 
-Rassemblez ces informations dans un petit tableau. C'est ce qui facilitera le plus la synchronisation au montage.
- 
-| Moment | Interaction avec le keycube | Texte qui apparaît |
-| --- | --- | --- |
-| 0 – 3 s | Aucune (mains immobiles) | — |
-| 3 – 8 s | Saisie du premier mot | `Bonjour` |
-| 8 – 15 s | Saisie de la suite | `, je tape avec le keycube.` |
-| 15 – 18 s | Aucune | — |
+- La durée approximative (30-60 secondes)
+- Le texte que vous voulez afficher dans l'interface virtuelle.
+- Les interactions à effectuer avec le keycube.
+- Le format de diffusion souhaité. (Vertical ou horizontal)
  
 ## Préparer l'environnement de tournage
  
@@ -85,8 +73,6 @@ Rassemblez ces informations dans un petit tableau. C'est ce qui facilitera le pl
    - de préférence en extérieur ;
    - bien éclairé.
 2. Préparer le keycube et les accessoires nécessaires (batterie de la caméra chargée, carte mémoire vide).
- 
----
  
 # 3. Tournage de la vidéo POV
  
@@ -138,8 +124,6 @@ Configurer la GoPro HERO12 selon les paramètres suivants :
  
 > **Astuce :** en visionnant la prise retenue, notez combien de temps dure la saisie du texte. Cette durée vous servira à régler la vitesse d'apparition des lettres à l'étape suivante.
  
----
- 
 # 4. Création du texte animé
  
 ## Ouvrir l'interface web
@@ -186,8 +170,6 @@ Configurer la GoPro HERO12 selon les paramètres suivants :
  
 <img alt="Téléchargement de la vidéo" src="https://github.com/user-attachments/assets/ddcfa161-0848-4b63-beb7-abaae3657e99" />
  
----
- 
 # 5. Organisation des fichiers
  
 1. Transférer la séquence POV de la caméra vers l'ordinateur.
@@ -202,8 +184,6 @@ keycube-video/
 ├── Projet/
 └── Exports/
 ```
- 
----
  
 # 6. Montage dans Shotcut
  
@@ -298,6 +278,8 @@ V2 reste vide pour le moment : elle accueillera le fond de couleur à l'étape 6
 <img alt="59" src="https://github.com/user-attachments/assets/9711f139-fa79-4928-b823-e0465720b50d" />
 
 3. Ajouter le filtre **« Chroma Key: Simple »**.
+ - Appuyer sur l'icône **« + »**
+ - Taper **« Chroma key »** dans la barre de recherche
  
 <img alt="61" src="https://github.com/user-attachments/assets/a65c685f-ba91-4cba-8fe5-5ffd2e39d037" />
 <img alt="62" src="https://github.com/user-attachments/assets/0d08650e-2a0f-4bfe-9a10-bd7dbf2b9555" />
@@ -319,7 +301,7 @@ V2 reste vide pour le moment : elle accueillera le fond de couleur à l'étape 6
  
 ## 6.7 Synchroniser le texte avec les interactions
  
-Cette étape donne l'impression que le texte est réellement produit par les interactions avec le keycube. Faites-la **avant** de créer le fond, puisque la durée du fond dépend de la position du texte.
+Cette étape donne l'impression que le texte est réellement produit par les interactions avec le keycube.
  
 1. Repérer, sur V1, la première interaction avec le keycube.
 2. Repérer, sur V3, l'apparition du premier caractère.
@@ -366,7 +348,8 @@ Cette étape donne l'impression que le texte est réellement produit par les int
 1. Sélectionner le clip du **fond de couleur (V2)**. N'appliquez pas ce filtre au texte, sinon il deviendra transparent lui aussi.
 2. Ajouter le filtre **« Opacity »**.
 
-<img alt="72" src="https://github.com/user-attachments/assets/8779318b-d9c5-45d5-85aa-cfff7100bc3c" />
+<img alt="fond semi transparent" src="https://github.com/user-attachments/assets/d0f5f985-d339-4559-95ca-c1962774c621" />
+
  
 3. Réduire progressivement l'opacité jusqu'à obtenir un résultat satisfaisant.
  
@@ -377,8 +360,6 @@ Cette étape donne l'impression que le texte est réellement produit par les int
 1. Visionner toute la séquence.
 2. Vérifier que le texte reste lisible, que le fond encadre bien le texte et que la synchronisation est juste.
 3. Enregistrer le projet (**Ctrl + S**).
- 
----
  
 # 7. Version verticale (facultatif)
  
@@ -391,39 +372,32 @@ Cette étape donne l'impression que le texte est réellement produit par les int
 5. Vérifier la visibilité des mains et du keycube.
 6. Vérifier la lisibilité du texte.
  
----
- 
 # 8. Exportation
  
 1. Ouvrir le panneau d'exportation : **View → Export** (en haut à gauche de l'interface du logiciel).
  
-<img alt="Menu Export" src="https://github.com/user-attachments/assets/2ca584a4-4354-47fd-b79f-4d720e61d8a1" />
+<img alt="image" src="https://github.com/user-attachments/assets/192e342a-e918-4190-a183-87d3d348d666" />
  
-2. Choisir un préréglage **H.264** et vérifier les paramètres :
+2. Choisir un préréglage **H.264 High Profile** et vérifier les paramètres (advanced) :
+<img alt="export1" src="https://github.com/user-attachments/assets/c6b1c9f1-63e7-427d-9ab1-4346d5f9aceb" />
+
+**S'assurer que la résolution inscrite est le même format dans lequel vous avez enregistrer sur votre caméra**
+<img alt="Export 2" src="https://github.com/user-attachments/assets/561b31d6-6923-40eb-984d-b4baa4daf15e" />
+
  
-| Paramètre | Valeur recommandée |
-| --- | --- |
-| Format | MP4 |
-| Codec vidéo | H.264 |
-| Résolution | 1920 × 1080 (horizontal) ou 1080 × 1920 (vertical) |
-| Fréquence d'images | 24 fps |
-| Codec audio | AAC |
- 
-3. Cliquer sur **« Export Video/Audio »**.
+3. Sélectionner from **«Timeline»** et Cliquer sur **« Export Video/Audio »**.
  
 <img alt="Bouton Export Video/Audio" src="https://github.com/user-attachments/assets/cb539a15-d203-4ce4-864e-61bfef494166" />
  
 4. Choisir l'emplacement (le dossier `Exports/`) et le nom du fichier, puis cliquer sur **« Save »**.
  
-<img alt="Choix de l'emplacement de l'export" src="https://github.com/user-attachments/assets/e0b64018-23d1-4646-b875-d370dfa37fe4" />
- 
+<img  alt="export4" src="https://github.com/user-attachments/assets/74aaf835-4dd7-464a-b7a3-fac9d9865b1e" />
+
 5. Un crochet vert s'affiche lorsque l'exportation est terminée.
  
 <img alt="Exportation terminée" src="https://github.com/user-attachments/assets/406bf1e4-6eb2-4c40-9548-45693bcf6bee" />
  
 La vidéo se trouve dans le dossier où vous l'avez enregistrée.
- 
----
  
 # 9. Liste de vérification finale
  
@@ -435,8 +409,6 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
 - [ ] Les interactions sont synchronisées avec l'apparition du texte.
 - [ ] Le positionnement de l'interface est crédible.
 - [ ] La vidéo exportée ne contient aucune erreur visuelle.
- 
----
  
 # 10. Dépannage et conseils
  
@@ -450,8 +422,6 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
 | Le keycube sort du cadre en version verticale | Recadrer la séquence POV ou refilmer avec un mode de vue plus large. |
  
 **À retenir :** la synchronisation demande toujours quelques ajustements manuels. Un scénario précis et un rythme de saisie régulier pendant le tournage réduisent beaucoup ce travail.
- 
----
  
 # Annexe : raccourcis Shotcut utiles
  
