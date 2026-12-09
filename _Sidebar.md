@@ -7,7 +7,7 @@
 - [[Cahier des charges]] 
 - [[Calendrier de réalisation : Projet keycube Vidéo]]
 - [[Tutoriel de création de vidéo POV]]
-- [[Tutoriel de création de vidéo POV 2]]
+- [[Tutoriel de création de vidéo POV V2]]
 
 ### Expérimentations
 - [[Paramètres Gopro HERO12]]
