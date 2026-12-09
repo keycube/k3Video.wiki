@@ -381,7 +381,47 @@ Cette étape donne l'impression que le texte est réellement produit par les int
 2. Choisir un préréglage **H.264 High Profile** et vérifier les paramètres (advanced) :
 <img alt="export1" src="https://github.com/user-attachments/assets/c6b1c9f1-63e7-427d-9ab1-4346d5f9aceb" />
 
-**S'assurer que la résolution inscrite est le même format dans lequel vous avez enregistrer sur votre caméra**
+## Réglages avancés de l'exportation (Advanced)
+
+> Seules la **résolution**, le **ratio** et la **qualité** changent selon l'usage. Tout le reste reste identique.
+
+### Onglet Video
+
+| Réglage | Valeur à choisir |
+| --- | --- |
+| Reframe | Ne pas utiliser |
+| Resolution | **1920 × 1080** (horizontal) · **1080 × 1920** (vertical) · 3840 × 2160 (4K) |
+| Aspect ratio | **16 : 9** (horizontal) · **9 : 16** (vertical) |
+| Frames/sec | **24** (identique au projet) |
+| Color range | **Broadcast Limited (MPEG)** (le plus compatible avec les lecteurs et le web) |
+| Scan mode | Progressive |
+| Field order / Deinterlacer | Ne pas toucher (sert seulement aux vidéos entrelacées) |
+| Interpolation | Bilinear, ou **Bicubic** pour réduire du 4K vers le 1080p (plus net) |
+| Use preview scaling | Décoché |
+| Parallel processing | Décoché (à cocher seulement pour accélérer un brouillon) |
+
+### Onglet Codec
+
+| Réglage | Valeur à choisir |
+| --- | --- |
+| Codec | **libx264** (H.264) |
+| Rate control | **Quality-based VBR** |
+| Quality | **60–70 %** (web, réseaux sociaux) · 70–80 % (présentation) · 50 % (brouillon) |
+| GOP / B frames | Laisser les valeurs par défaut |
+| Codec threads | 0 (automatique) |
+| Use hardware decoder | Décoché |
+| Disable video | Décoché |
+
+### Onglet Audio
+
+| Réglage | Valeur à choisir |
+| --- | --- |
+| Channels | 2 (stereo) |
+| Sample rate | 48000 Hz |
+| Codec | aac |
+| Rate control | Average Bitrate |
+| Bitrate | 192k ou 256k |
+| Disable audio | **Coché** si la vidéo n'a pas de son utile |
 <img alt="Export 2" src="https://github.com/user-attachments/assets/561b31d6-6923-40eb-984d-b4baa4daf15e" />
 
  
