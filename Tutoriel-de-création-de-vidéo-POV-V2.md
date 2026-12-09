@@ -310,7 +310,7 @@ V2 reste vide pour le moment : elle accueillera le fond de couleur à l'étape 6
 <img alt="size111" src="https://github.com/user-attachments/assets/82b27421-e038-49f2-a4f9-31d9834aa3da" />
 
  
-## 6.8 Synchroniser le texte avec les interactions
+## 6.9 Synchroniser le texte avec les interactions
  
 Cette étape donne l'impression que le texte est réellement produit par les interactions avec le keycube.
  
@@ -322,7 +322,7 @@ Cette étape donne l'impression que le texte est réellement produit par les int
 6. Au besoin, découper le clip du texte (raccourci **S**) et décaler les morceaux.
 7. Si les écarts restent trop importants, réenregistrer l'interface avec une vitesse d'apparition différente.
  
-## 6.8 Créer le fond de l'interface
+## 6.1.1 Créer le fond de l'interface
  
 ### Ajouter le fond de couleur
  
@@ -366,7 +366,7 @@ Cette étape donne l'impression que le texte est réellement produit par les int
  
 <img alt="73" src="https://github.com/user-attachments/assets/e6c1526c-7de6-4a9e-b6c4-c66bbaa70000" />
  
-## 6.9 Visionner et vérifier
+## 6.1.2 Visionner et vérifier
  
 1. Visionner toute la séquence.
 2. Vérifier que le texte reste lisible, que le fond encadre bien le texte et que la synchronisation est juste.
