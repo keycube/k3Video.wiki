@@ -298,8 +298,19 @@ V2 reste vide pour le moment : elle accueillera le fond de couleur à l'étape 6
  
 <img alt="Vérification des contours" src="https://github.com/user-attachments/assets/0909c9fe-ba16-4b0b-bdcb-e0859e62a939" />
 <img alt="Texte sans contour" src="https://github.com/user-attachments/assets/8a3d05c3-7db5-4bd5-b181-905968a8b251" />
+
+## 6.7 Déplacer et ajuster le texte (Falcultatif)
+
+1. Ajouter le filtre «Size, Position & Rotate»
+<img alt="position1" src="https://github.com/user-attachments/assets/014dbed3-e323-4a98-9b28-95821ece6a07" />
+
+2. Déplacer le texte grâce à la boule au centre de la vidéo
+3. Ajuster la taille du texte avec les 4 coins de la vidéo
+
+<img alt="size111" src="https://github.com/user-attachments/assets/82b27421-e038-49f2-a4f9-31d9834aa3da" />
+
  
-## 6.7 Synchroniser le texte avec les interactions
+## 6.8 Synchroniser le texte avec les interactions
  
 Cette étape donne l'impression que le texte est réellement produit par les interactions avec le keycube.
  
