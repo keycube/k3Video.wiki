@@ -490,5 +490,5 @@ Sur macOS, remplacer **Ctrl** par **Cmd**.
 
 ## Tutoriel vidéo (Anglais)
 
-Voici le lien pour écouter la version vidéo du tutoriel : (keycube video tutorial)[https://youtu.be/TohQzX_qUwQ]
+Voici le lien pour écouter la version vidéo du tutoriel : [keycube video tutorial](https://youtu.be/TohQzX_qUwQ)
  
