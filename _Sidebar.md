@@ -21,3 +21,4 @@
 - [[Semaine 10 : Développement interface web et outils de capture d'écran]]
 - [[Semaine 11 : Développement de l'interface web (suite)]]
 - [[Semaine 12 : Modifications interface web / Tutoriel vidéo POV]]
+- [[Semaine 13 et 14 : Ajustement tutoriel et création du tutoriel vidéo]]
