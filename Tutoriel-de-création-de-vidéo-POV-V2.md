@@ -474,7 +474,9 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
  
 **À retenir :** la synchronisation demande toujours quelques ajustements manuels. Un scénario précis et un rythme de saisie régulier pendant le tournage réduisent beaucoup ce travail.
  
-# Annexe : raccourcis Shotcut utiles
+# Annexe : 
+
+## Raccourcis Shotcut utiles
  
 | Action | Raccourci |
 | --- | --- |
@@ -485,4 +487,8 @@ Avant de considérer la vidéo comme terminée, vérifier les éléments suivant
 | Avancer / reculer d'une image | **→ / ←** |
  
 Sur macOS, remplacer **Ctrl** par **Cmd**.
+
+## Tutoriel vidéo (Anglais)
+
+Voici le lien pour écouter la version vidéo du tutoriel : (keycube video tutorial)[https://youtu.be/TohQzX_qUwQ]
  
